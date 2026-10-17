@@ -79,9 +79,11 @@
      that this is fine: "a bank transfer page done well converts
      perfectly fine." The job is legitimacy and friction removal.
 
-     Section order is the brief's, unchanged:
-       hero · choose your cause · bank transfer · enquiry form ·
-       other ways to give · where your money goes · trust · FAQ
+     Section order (revised after client review): hero · give by bank
+     transfer (cause + account in one band) · enquiry form · other ways
+     to give · where your money goes · trust · join our mission (shared
+     with the homepage, sits above the footer). The FAQ and the partner
+     logo strip were removed at the client's request.
 
      ONE NOTE ON THAT ORDER: the brief's own reasoning for the
      suggested amounts is that they "anchor what people give" — which
@@ -104,8 +106,6 @@
        · reference format ... Finance
        · receipt address .... Finance
        · amounts + tiers .... Programmes
-       · FAQ ................ Comms
-       · partner logos ...... §8 decision #5, Partnerships
      ============================================================ -->
 
 <!-- ===================== 1. HERO (§7.4 — one image, one line) ===================== -->
@@ -134,127 +134,132 @@
   </div>
 </section>
 
-<!-- ===================== 2. CHOOSE YOUR CAUSE (§7.4) ===================== -->
-<!-- Two cards. MAYEIN confirmed ONE bank account, so the choice does not
-     swap the account — it sets the transfer reference, which is how
-     Finance tells the gifts apart, and preselects "Donating to" on the
-     enquiry form further down. Built so a second account can be added
-     later without restructuring: give the chosen card a data-account
-     and the bank block reads from it. -->
-<section class="band band--light" id="cause">
-  <div class="container">
-    <div class="dsection__head" data-reveal>
-      <p class="eyebrow">Step one</p>
-      <h2 class="section-title">Choose what your gift supports</h2>
-      <p class="dsection__lead">
-        Both go to MAYEIN. The choice tells our finance team what your transfer is for.
-      </p>
-    </div>
+<!-- ===================== 2. GIVE BY BANK TRANSFER (§7.4 — steps one and two) =====================
+     Was two full-width bands (choose your cause, then the account). Now
+     one band, two columns: the choice on the left, the account on the
+     right, so the donor never scrolls between "what for" and "where to".
 
-    <div class="causes" role="radiogroup" aria-label="Choose what your gift supports" data-reveal data-reveal-delay="80">
+     MAYEIN confirmed ONE bank account, so the choice does not swap the
+     account — it sets the transfer reference, which is how Finance tells
+     the gifts apart, and preselects "Donating to" on the enquiry form
+     further down. Built so a second account can be added later without
+     restructuring: give the chosen card a data-account and the bank
+     block reads from it.
 
-      <button type="button" class="cause is-active" role="radio" aria-checked="true"
-              data-cause="MAYEIN" data-ref="MAYEIN">
-        <span class="cause__tick" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
-        </span>
-        <span class="cause__name">MAYEIN &mdash; where it&rsquo;s needed most</span>
-        <span class="cause__desc">
-          Goes wherever the need is greatest across education, entrepreneurship,
-          gender equity and civic engagement.
-        </span>
-      </button>
-
-      <button type="button" class="cause" role="radio" aria-checked="false"
-              data-cause="SMILS" data-ref="SMILS">
-        <span class="cause__tick" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
-        </span>
-        <span class="cause__name">SMILS &mdash; the SMART Libraries</span>
-        <span class="cause__desc">
-          Community libraries and the mobile library van: ICT training, CBT
-          preparation, reading and mentoring. <a href="smils.html">What SMILS is</a>.
-        </span>
-      </button>
-
-    </div>
-  </div>
-</section>
-
-<!-- ===================== 3. BANK TRANSFER (§7.4 — the main route) ===================== -->
-<!-- ============================================================
      DETAILS NEEDED — §8 decision #1, owner: Finance, status open.
      The brief requires these to be "double-checked by Finance before
      publishing. Get this signed off in writing." Until that exists,
      the three values below stay as flagged placeholders. They are the
      only thing on this site that moves money; a wrong digit here
      sends a donor's gift to a stranger, so Rule 2 is not negotiable.
-
      To publish: replace the three data-pending spans with the real
-     values and delete the notice. Nothing else needs to change —
-     the copy button reads whatever is in #acctNumber.
-     ============================================================ -->
+     values and delete the notice. The copy button reads #acctNumber. -->
 <section class="band band--white" id="bank">
   <div class="container">
     <div class="dsection__head" data-reveal>
-      <p class="eyebrow">Step two</p>
-      <h2 class="section-title">Transfer to this account</h2>
+      <p class="eyebrow">Give by bank transfer</p>
+      <h2 class="section-title">Choose a cause, then transfer</h2>
     </div>
 
-    <div class="bank" data-reveal data-reveal-delay="80">
+    <div class="dgive">
 
-      <p class="bank__notice" role="note">
-        <strong>Not live yet.</strong> These details are awaiting written confirmation
-        from MAYEIN&rsquo;s finance team. Please don&rsquo;t transfer against them.
-      </p>
+      <!-- step 1 -->
+      <div class="dgive__col" id="cause" data-reveal>
+        <p class="dstep"><span class="dstep__n">1</span> Choose what your gift supports</p>
 
-      <dl class="bank__rows">
-        <div class="bank__row">
-          <dt>Account name</dt>
-          <dd><span class="bank__value is-pending" data-pending>Awaiting Finance</span></dd>
-        </div>
+        <div class="causes" role="radiogroup" aria-label="Choose what your gift supports">
 
-        <div class="bank__row">
-          <dt>Bank</dt>
-          <dd><span class="bank__value is-pending" data-pending>Awaiting Finance</span></dd>
-        </div>
-
-        <div class="bank__row bank__row--number">
-          <dt>Account number</dt>
-          <dd>
-            <span class="bank__value bank__value--big is-pending" id="acctNumber" data-pending>0000000000</span>
-            <button type="button" class="copy" id="copyAcct" data-copy-target="#acctNumber"
-                    aria-label="Copy the account number">
-              <svg class="copy__icon" viewBox="0 0 24 24" aria-hidden="true">
-                <rect x="9" y="9" width="11" height="11" rx="2"/>
-                <path d="M5 15V5a2 2 0 0 1 2-2h10"/>
-              </svg>
-              <span class="copy__label">Copy</span>
-            </button>
-          </dd>
-        </div>
-
-        <div class="bank__row">
-          <dt>Use this reference</dt>
-          <dd>
-            <span class="bank__value bank__value--ref"><span id="refPrefix">MAYEIN</span> &ndash; your name</span>
-            <span class="bank__hint">
-              <!-- TODO(finance): confirm the format Finance actually needs to
-                   identify a gift. The brief suggests cause + donor name. -->
-              It&rsquo;s how we know the gift is yours, and what it&rsquo;s for.
+          <button type="button" class="cause is-active" role="radio" aria-checked="true"
+                  data-cause="MAYEIN" data-ref="MAYEIN">
+            <img class="cause__img" src="assets/asset_018.jpg" alt="" loading="lazy">
+            <span class="cause__text">
+              <span class="cause__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+              </span>
+              <span class="cause__name">MAYEIN &mdash; where it&rsquo;s needed most</span>
+              <span class="cause__desc">
+                Goes wherever the need is greatest across education, entrepreneurship,
+                gender equity and civic engagement.
+              </span>
             </span>
-          </dd>
-        </div>
-      </dl>
+          </button>
 
-      <p class="bank__receipt">
-        <strong>Send us your receipt</strong> at
-        <!-- TODO(finance): is this the right inbox for donations, or does
-             Finance want a dedicated address? info@mayein.org is the one
-             already published in the footer. -->
-        <a href="mailto:info@mayein.org">info@mayein.org</a>
-        and we&rsquo;ll acknowledge it. It also means we can thank you properly.
-      </p>
+          <button type="button" class="cause" role="radio" aria-checked="false"
+                  data-cause="SMILS" data-ref="SMILS">
+            <img class="cause__img" src="assets/asset_006.jpeg" alt="" loading="lazy">
+            <span class="cause__text">
+              <span class="cause__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+              </span>
+              <span class="cause__name">SMILS &mdash; the SMART Libraries</span>
+              <span class="cause__desc">
+                Community libraries and the mobile library van: ICT training, CBT
+                preparation, reading and mentoring. <a href="smils.html">What SMILS is</a>.
+              </span>
+            </span>
+          </button>
+
+        </div>
+      </div>
+
+      <!-- step 2 -->
+      <div class="dgive__col" data-reveal data-reveal-delay="80">
+        <p class="dstep"><span class="dstep__n">2</span> Transfer to this account</p>
+
+        <div class="bank">
+
+          <p class="bank__notice" role="note">
+            <strong>Not live yet.</strong> These details are awaiting written confirmation
+            from MAYEIN&rsquo;s finance team. Please don&rsquo;t transfer against them.
+          </p>
+
+          <dl class="bank__rows">
+            <div class="bank__row">
+              <dt>Account name</dt>
+              <dd><span class="bank__value is-pending" data-pending>Awaiting Finance</span></dd>
+            </div>
+
+            <div class="bank__row">
+              <dt>Bank</dt>
+              <dd><span class="bank__value is-pending" data-pending>Awaiting Finance</span></dd>
+            </div>
+
+            <div class="bank__row bank__row--number">
+              <dt>Account number</dt>
+              <dd>
+                <span class="bank__value bank__value--big is-pending" id="acctNumber" data-pending>0000000000</span>
+                <button type="button" class="copy" id="copyAcct" data-copy-target="#acctNumber"
+                        aria-label="Copy the account number">
+                  <svg class="copy__icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="9" y="9" width="11" height="11" rx="2"/>
+                    <path d="M5 15V5a2 2 0 0 1 2-2h10"/>
+                  </svg>
+                  <span class="copy__label">Copy</span>
+                </button>
+              </dd>
+            </div>
+
+            <div class="bank__row bank__row--ref">
+              <dt>Use this reference</dt>
+              <dd>
+                <!-- TODO(finance): confirm the format Finance actually needs to
+                     identify a gift. The brief suggests cause + donor name. -->
+                <span class="bank__value bank__value--ref"><span id="refPrefix">MAYEIN</span> &ndash; your name</span>
+              </dd>
+            </div>
+          </dl>
+
+          <!-- TODO(finance): is this the right inbox for donations, or does
+               Finance want a dedicated address? info@mayein.org is the one
+               already published in the footer. -->
+          <p class="bank__receipt">
+            <strong>Send us your receipt</strong> at
+            <a href="mailto:info@mayein.org">info@mayein.org</a>
+            and we&rsquo;ll acknowledge it.
+          </p>
+
+        </div>
+      </div>
 
     </div>
   </div>
@@ -288,8 +293,12 @@
       </p>
     </div>
 
-    <form class="dform" id="donateForm" action="DONATION_FORM_ACTION_URL" method="post" novalidate
-          data-reveal data-reveal-delay="80">
+    <div class="dsplit" data-reveal data-reveal-delay="80">
+      <figure class="dsplit__media">
+        <img src="assets/asset_017.jpg" alt="A MAYEIN mentor guiding children through a digital literacy session" loading="lazy">
+      </figure>
+
+    <form class="dform" id="donateForm" action="DONATION_FORM_ACTION_URL" method="post" novalidate>
 
       <div class="dform__grid">
         <p class="dform__field">
@@ -330,6 +339,7 @@
       <button class="btn btn--primary dform__submit" type="submit">Send enquiry</button>
       <p class="dform__msg" id="donateFormMsg" role="status" aria-live="polite"></p>
     </form>
+    </div>
   </div>
 </section>
 
@@ -349,27 +359,39 @@
     <ul class="ways" data-reveal data-reveal-delay="80">
 
       <li class="way">
-        <h3 class="way__title">Books</h3>
-        <p>Children&rsquo;s and secondary-level titles stock the SMART Libraries directly.</p>
-        <p class="way__route is-pending" data-pending>Drop-off point to be confirmed</p>
+        <img class="way__img" src="assets/asset_010.jpg" alt="Young people reading and studying in a MAYEIN SMART Library" loading="lazy">
+        <div class="way__body">
+          <h3 class="way__title">Books</h3>
+          <p>Children&rsquo;s and secondary-level titles stock the SMART Libraries directly.</p>
+          <p class="way__route is-pending" data-pending>Drop-off point to be confirmed</p>
+        </div>
       </li>
 
       <li class="way">
-        <h3 class="way__title">Laptops and tablets</h3>
-        <p>Working devices go into ICT training and CBT preparation.</p>
-        <p class="way__route is-pending" data-pending>Drop-off point to be confirmed</p>
+        <img class="way__img" src="assets/asset_008.jpg" alt="A facilitator helping students on laptops in a classroom" loading="lazy">
+        <div class="way__body">
+          <h3 class="way__title">Laptops and tablets</h3>
+          <p>Working devices go into ICT training and CBT preparation.</p>
+          <p class="way__route is-pending" data-pending>Drop-off point to be confirmed</p>
+        </div>
       </li>
 
       <li class="way">
-        <h3 class="way__title">Your time</h3>
-        <p>Mentoring, reading sessions, ICT tutoring and events support.</p>
-        <p class="way__route"><a href="volunteer.html">Volunteer with us</a></p>
+        <img class="way__img" src="assets/asset_017.jpg" alt="A MAYEIN mentor talking with children at a digital literacy event" loading="lazy">
+        <div class="way__body">
+          <h3 class="way__title">Your time</h3>
+          <p>Mentoring, reading sessions, ICT tutoring and events support.</p>
+          <p class="way__route"><a href="volunteer.html">Volunteer with us</a></p>
+        </div>
       </li>
 
       <li class="way">
-        <h3 class="way__title">Corporate partnership</h3>
-        <p>Fund a library, sponsor a cohort, or match your staff&rsquo;s giving.</p>
-        <p class="way__route is-pending" data-pending>Named contact to be confirmed</p>
+        <img class="way__img" src="assets/asset_006.jpeg" alt="Community members at the MAYEIN SMART Library launch in Eleyele, Ibadan" loading="lazy">
+        <div class="way__body">
+          <h3 class="way__title">Corporate partnership</h3>
+          <p>Fund a library, sponsor a cohort, or match your staff&rsquo;s giving.</p>
+          <p class="way__route is-pending" data-pending>Named contact to be confirmed</p>
+        </div>
       </li>
 
     </ul>
@@ -401,16 +423,25 @@
 
     <ul class="tiers" data-reveal data-reveal-delay="80">
       <li class="tier">
-        <p class="tier__amount is-pending" data-pending>&#8358;&mdash;</p>
-        <p class="tier__buys is-pending" data-pending>Amount and what it buys &mdash; awaiting Programmes</p>
+        <img class="tier__img" src="assets/asset_016.jpg" alt="Students at laptops during the Oyo e-Literacy Project" loading="lazy">
+        <div class="tier__body">
+          <p class="tier__amount is-pending" data-pending>&#8358;&mdash;</p>
+          <p class="tier__buys is-pending" data-pending>Amount and what it buys &mdash; awaiting Programmes</p>
+        </div>
       </li>
       <li class="tier">
-        <p class="tier__amount is-pending" data-pending>&#8358;&mdash;</p>
-        <p class="tier__buys is-pending" data-pending>Amount and what it buys &mdash; awaiting Programmes</p>
+        <img class="tier__img" src="assets/asset_005.jpg" alt="A MAYEIN facilitator guiding students through a digital literacy session" loading="lazy">
+        <div class="tier__body">
+          <p class="tier__amount is-pending" data-pending>&#8358;&mdash;</p>
+          <p class="tier__buys is-pending" data-pending>Amount and what it buys &mdash; awaiting Programmes</p>
+        </div>
       </li>
       <li class="tier">
-        <p class="tier__amount is-pending" data-pending>&#8358;&mdash;</p>
-        <p class="tier__buys is-pending" data-pending>Amount and what it buys &mdash; awaiting Programmes</p>
+        <img class="tier__img" src="assets/asset_020.jpg" alt="Students raising their hands in a MAYEIN classroom session" loading="lazy">
+        <div class="tier__body">
+          <p class="tier__amount is-pending" data-pending>&#8358;&mdash;</p>
+          <p class="tier__buys is-pending" data-pending>Amount and what it buys &mdash; awaiting Programmes</p>
+        </div>
       </li>
     </ul>
 
@@ -422,10 +453,7 @@
 
 <!-- ===================== 7. TRUST SIGNALS (§7.4) ===================== -->
 <!-- The two registrations are real and already published in the footer,
-     so they are stated plainly here rather than flagged.
-     LOGOS NEEDED — §8 decision #5: the final partner list AND written
-     permission to display each logo. Same placeholder strip as the
-     homepage; for an NGO that permission is not optional. -->
+     so they are stated plainly here rather than flagged. -->
 <section class="band band--white" id="trust">
   <div class="container">
     <div class="dsection__head" data-reveal>
@@ -449,60 +477,18 @@
     </ul>
   </div>
 
-  <p class="container partners__label" data-reveal>Partners &amp; donors</p>
-  <div class="partners__marquee" id="partnersMarquee" data-reveal data-reveal-delay="80">
-    <ul class="partners__track">
-      <li class="partners__logo is-placeholder"><span class="placeholder__tag">LOGO</span></li>
-      <li class="partners__logo is-placeholder"><span class="placeholder__tag">LOGO</span></li>
-      <li class="partners__logo is-placeholder"><span class="placeholder__tag">LOGO</span></li>
-      <li class="partners__logo is-placeholder"><span class="placeholder__tag">LOGO</span></li>
-      <li class="partners__logo is-placeholder"><span class="placeholder__tag">LOGO</span></li>
-      <li class="partners__logo is-placeholder"><span class="placeholder__tag">LOGO</span></li>
-      <li class="partners__logo is-placeholder"><span class="placeholder__tag">LOGO</span></li>
-      <li class="partners__logo is-placeholder"><span class="placeholder__tag">LOGO</span></li>
-    </ul>
-  </div>
 </section>
 
-<!-- ===================== 8. FAQ (§7.4 — short) ===================== -->
-<!-- ============================================================
-     ANSWERS NEEDED — owner: Comms. The brief asks for "a short FAQ"
-     without saying what goes in it. The four questions below are the
-     ones this page actually raises in a donor's mind — no card
-     payment, no receipt yet, where the money goes, tax relief. The
-     questions are structural, so they are written; every ANSWER is a
-     factual claim about MAYEIN's finances and status, so none is
-     invented.
-     ============================================================ -->
-<section class="band band--light" id="faq">
+<!-- ===================== JOIN OUR MISSION (same block as the homepage §12) ===================== -->
+<section class="cta" id="cta">
   <div class="container">
-    <div class="dsection__head" data-reveal>
-      <p class="eyebrow">Questions</p>
-      <h2 class="section-title">Before you give</h2>
-    </div>
-
-    <div class="faq" data-reveal data-reveal-delay="80">
-
-      <details class="faq__item">
-        <summary>Why can&rsquo;t I pay by card?</summary>
-        <div class="faq__answer is-pending" data-pending>Answer awaiting Comms.</div>
-      </details>
-
-      <details class="faq__item">
-        <summary>Will I get a receipt?</summary>
-        <div class="faq__answer is-pending" data-pending>Answer awaiting Comms.</div>
-      </details>
-
-      <details class="faq__item">
-        <summary>How much of my gift reaches the programmes?</summary>
-        <div class="faq__answer is-pending" data-pending>Answer awaiting Finance.</div>
-      </details>
-
-      <details class="faq__item">
-        <summary>Is my donation tax deductible?</summary>
-        <div class="faq__answer is-pending" data-pending>Answer awaiting Finance.</div>
-      </details>
-
+    <h2 class="cta__title" data-reveal>Join our mission</h2>
+    <p class="cta__lead" data-reveal data-reveal-delay="80">
+      Give young people across Nigeria a fairer start &mdash; with your money or your time.
+    </p>
+    <div class="cta__actions" data-reveal data-reveal-delay="160">
+      <a class="btn btn--solid" href="#bank">Donate</a>
+      <a class="btn btn--ghost" href="volunteer.html">Volunteer</a>
     </div>
   </div>
 </section>

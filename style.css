@@ -1483,11 +1483,33 @@ p:last-child { margin-bottom: 0; }
    radios because the whole card is the hit area — the group keeps
    role="radiogroup" and aria-checked so it still reads as a choice.
    ============================================================ */
-.causes { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.dgive { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px; align-items: start; }
+.dstep {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 14px;
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--dark-blue);
+}
+.dstep__n {
+  display: grid; place-content: center;
+  width: 26px; height: 26px;
+  border-radius: var(--r-full);
+  background: var(--dark-blue);
+  color: var(--white);
+  font-size: 13px;
+}
+
+.causes { display: grid; grid-template-columns: 1fr; gap: 16px; }
 .cause {
   position: relative;
-  display: block;
-  padding: 26px 26px 26px 60px;
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr);
+  padding: 0;
+  overflow: hidden;
   text-align: left;
   background: var(--white);
   border: 1.5px solid var(--light-gray);
@@ -1500,9 +1522,11 @@ p:last-child { margin-bottom: 0; }
 }
 .cause:hover { transform: translateY(-2px); box-shadow: var(--shadow-lift); }
 .cause.is-active { border-color: var(--dark-blue); box-shadow: 0 0 0 1.5px var(--dark-blue); }
+.cause__img { width: 100%; height: 100%; min-height: 128px; object-fit: cover; }
+.cause__text { position: relative; display: block; padding: 18px 18px 18px 52px; }
 .cause__tick {
   position: absolute;
-  top: 27px; left: 24px;
+  top: 19px; left: 18px;
   display: grid; place-content: center;
   width: 22px; height: 22px;
   border: 1.5px solid var(--light-gray);
@@ -1516,11 +1540,11 @@ p:last-child { margin-bottom: 0; }
   display: block;
   font-family: var(--font-head);
   font-weight: 600;
-  font-size: 17px;
+  font-size: 16px;
   color: var(--dark-blue);
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
-.cause__desc { display: block; font-size: 15px; line-height: 1.65; color: var(--dark-gray-2); }
+.cause__desc { display: block; font-size: 14.5px; line-height: 1.6; color: var(--dark-gray-2); }
 .cause__desc a { color: var(--blue-4); text-decoration: underline; text-underline-offset: 2px; }
 
 /* ============================================================
@@ -1529,28 +1553,29 @@ p:last-child { margin-bottom: 0; }
    contrast, and the account number is the largest thing on the page.
    ============================================================ */
 .bank {
-  max-width: 680px;
-  padding: 8px 34px 34px;
+  padding: 0 22px 18px;
   background: var(--white);
   border: 1.5px solid var(--light-gray);
   border-radius: var(--r-xl);
   box-shadow: var(--shadow-lift);
 }
 .bank__notice {
-  margin: 0 -34px 26px;
-  padding: 14px 34px;
+  margin: 0 -22px 12px;
+  padding: 10px 22px;
   background: rgba(239, 132, 81, .12);
   border-bottom: 1px solid rgba(239, 132, 81, .34);
   border-radius: var(--r-xl) var(--r-xl) 0 0;
-  font-size: 14.5px;
-  line-height: 1.6;
+  font-size: 13.5px;
+  line-height: 1.5;
   color: #8a4420;
 }
 .bank__notice strong { color: #7a3a18; }
 
-.bank__rows { margin: 0; }
-.bank__row { padding: 18px 0; border-bottom: 1px solid var(--light-gray); }
-.bank__row:last-child { border-bottom: 0; padding-bottom: 0; }
+.bank__rows { margin: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 20px; }
+.bank__row { padding: 10px 0; border-bottom: 1px solid var(--light-gray); }
+.bank__row--number,
+.bank__row--ref { grid-column: 1 / -1; }
+.bank__row:last-child { border-bottom: 0; }
 .bank__row dt {
   font-family: var(--font-head);
   font-weight: 600;
@@ -1558,24 +1583,24 @@ p:last-child { margin-bottom: 0; }
   letter-spacing: .12em;
   text-transform: uppercase;
   color: var(--dark-gray-2);
-  margin-bottom: 8px;
+  margin-bottom: 3px;
 }
-.bank__row dd { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.bank__row dd { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .bank__value {
   font-family: var(--font-head);
   font-weight: 600;
-  font-size: 19px;
+  font-size: 16px;
   color: var(--dark-blue);
 }
 /* the number itself: tabular figures and open letter-spacing so a
    donor can read it off the screen into a banking app without
    losing their place */
 .bank__value--big {
-  font-size: clamp(26px, 4vw, 34px);
+  font-size: clamp(22px, 2.6vw, 28px);
   letter-spacing: .06em;
   font-variant-numeric: tabular-nums;
 }
-.bank__value--ref { font-size: 17px; }
+.bank__value--ref { font-size: 15.5px; }
 .bank__hint {
   flex: 1 1 100%;
   font-family: var(--font-body);
@@ -1589,7 +1614,7 @@ p:last-child { margin-bottom: 0; }
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  padding: 9px 16px;
+  padding: 7px 14px;
   border: 1.5px solid var(--dark-blue);
   border-radius: var(--r-full);
   background: transparent;
@@ -1608,11 +1633,11 @@ p:last-child { margin-bottom: 0; }
 .copy.is-failed { border-color: var(--orange); color: #8a4420; }
 
 .bank__receipt {
-  margin: 26px 0 0;
-  padding-top: 22px;
+  margin: 10px 0 0;
+  padding-top: 12px;
   border-top: 1px solid var(--light-gray);
-  font-size: 15.5px;
-  line-height: 1.7;
+  font-size: 14px;
+  line-height: 1.6;
   color: var(--dark-gray-2);
 }
 .bank__receipt strong { color: var(--dark-blue); }
@@ -1621,6 +1646,9 @@ p:last-child { margin-bottom: 0; }
 /* ============================================================
    4. ENQUIRY FORM
    ============================================================ */
+.dsplit { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 44px; align-items: stretch; }
+.dsplit__media { margin: 0; border-radius: var(--r-xl); overflow: hidden; min-height: 340px; }
+.dsplit__media img { width: 100%; height: 100%; object-fit: cover; object-position: 30% center; }
 .dform { max-width: 680px; }
 .dform__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .dform__field { margin: 0; display: flex; flex-direction: column; gap: 7px; }
@@ -1675,9 +1703,13 @@ p:last-child { margin-bottom: 0; }
 .way {
   display: flex;
   flex-direction: column;
-  padding-top: 20px;
-  border-top: 2px solid var(--dark-blue);
+  overflow: hidden;
+  background: var(--white);
+  border: 1.5px solid var(--light-gray);
+  border-radius: var(--r-xl);
 }
+.way__img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.way__body { display: flex; flex-direction: column; flex: 1; padding: 18px 20px 22px; }
 .way__title {
   font-family: var(--font-head);
   font-weight: 600;
@@ -1704,12 +1736,14 @@ p:last-child { margin-bottom: 0; }
    ============================================================ */
 .tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .tier {
-  padding: 28px 24px;
+  overflow: hidden;
   background: var(--white);
   border-radius: var(--r-xl);
   border: 1.5px solid var(--light-gray);
   text-align: center;
 }
+.tier__img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.tier__body { padding: 22px 22px 26px; }
 .tier__amount {
   font-family: var(--font-head);
   font-weight: 700;
@@ -1743,45 +1777,14 @@ p:last-child { margin-bottom: 0; }
 .trust__value { font-size: 16px; line-height: 1.55; color: var(--dark-blue); margin-bottom: 0; }
 
 /* ============================================================
-   8. FAQ
-   <details> rather than scripted accordions: it opens with JS off,
-   it is keyboard and screen-reader correct for free, and Ctrl+F
-   finds the answers inside it in current browsers.
-   ============================================================ */
-.faq { max-width: 720px; }
-.faq__item { border-bottom: 1px solid var(--light-gray); }
-.faq__item summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 20px 0;
-  cursor: pointer;
-  list-style: none;
-  font-family: var(--font-head);
-  font-weight: 600;
-  font-size: 16.5px;
-  color: var(--dark-blue);
-}
-.faq__item summary::-webkit-details-marker { display: none; }
-.faq__item summary::after {
-  content: "+";
-  flex: 0 0 auto;
-  font-size: 22px;
-  font-weight: 500;
-  color: var(--blue-2);
-  transition: transform var(--t-fast) var(--ease-out);
-}
-.faq__item[open] summary::after { content: "\2212"; }
-.faq__answer { padding: 0 0 22px; font-size: 15.5px; line-height: 1.7; color: var(--dark-gray-2); }
-
-/* ============================================================
    DONATE — MOBILE
    Rule 1 is mobile first: this page is read on a phone with a
    banking app open in the other hand.
    ============================================================ */
 @media (max-width: 860px) {
-  .causes { grid-template-columns: 1fr; }
+  .dgive  { grid-template-columns: 1fr; gap: 28px; }
+  .dsplit { grid-template-columns: 1fr; gap: 28px; }
+  .dsplit__media { min-height: 0; aspect-ratio: 16 / 10; }
   .ways   { grid-template-columns: 1fr 1fr; }
   .trust  { grid-template-columns: 1fr; gap: 20px; }
   .tiers  { grid-template-columns: 1fr; }
@@ -1796,8 +1799,12 @@ p:last-child { margin-bottom: 0; }
   .dhero__title { max-width: none; }
   .dsection__head { margin-bottom: 28px; }
 
-  .bank { padding: 8px 20px 24px; border-radius: var(--r-lg); }
-  .bank__notice { margin: 0 -20px 22px; padding: 13px 20px; border-radius: var(--r-lg) var(--r-lg) 0 0; }
+  .cause { grid-template-columns: 96px minmax(0, 1fr); }
+  .cause__text { padding: 14px 14px 14px 46px; }
+  .cause__tick { left: 14px; top: 15px; }
+  .bank { padding: 0 18px 18px; border-radius: var(--r-lg); }
+  .bank__notice { margin: 0 -18px 10px; padding: 10px 18px; border-radius: var(--r-lg) var(--r-lg) 0 0; }
+  .bank__rows { grid-template-columns: 1fr; }
   /* the number and its copy button stack rather than squeeze */
   .bank__row--number dd { flex-direction: column; align-items: flex-start; gap: 14px; }
   .copy { width: 100%; justify-content: center; padding: 13px 16px; }
