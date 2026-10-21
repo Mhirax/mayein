@@ -2019,3 +2019,106 @@ p:last-child { margin-bottom: 0; }
 @media (prefers-reduced-motion: reduce) {
   .gallery__item img { transition: none; }
 }
+
+/* ============================================================
+   PROJECTS — brief §7.6
+   The card is the homepage's .card (one shape, one hover — brief
+   §4.3 Rule 1); the grid is .news__grid; the hero is .dhero; the
+   impact band is .impact/.stat; the gallery is .gallery. This block
+   adds only what those do not cover.
+   ============================================================ */
+
+/* the whole card is the link */
+a.pcard { color: inherit; height: 100%; }
+a.pcard:focus-visible { outline: 3px solid var(--blue-2); outline-offset: 3px; }
+a.pcard:hover .card__more { color: var(--dark-blue); }
+.pcard .card__more { transition: color var(--t-fast) var(--ease-out); }
+/* grid items stretch so every card in a row is the same height */
+.news__grid > li { display: flex; }
+.news__grid > li > .card { width: 100%; }
+/* the placeholder card is not a link, so it does not lift */
+.pcard--empty:hover { transform: none; box-shadow: var(--shadow-sm); }
+.pcard--empty .card__media { display: grid; }
+
+/* ---------- title band ---------- */
+.dhero--band { min-height: clamp(260px, 38vh, 380px); }
+.dhero__title--wide { max-width: none; }
+.crumb {
+  color: var(--yellow);
+  border-bottom: 1.5px solid rgba(255, 204, 0, .45);
+  padding-bottom: 1px;
+}
+.crumb:hover { border-bottom-color: var(--yellow); }
+
+/* ---------- strategic focus strip ---------- */
+.focus {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.focus__item {
+  display: grid;
+  place-content: center;
+  min-height: 84px;
+  padding: 14px 12px;
+  text-align: center;
+  background: var(--white);
+  border: 1.5px solid var(--light-gray);
+  border-top: 4px solid var(--yellow);
+  border-radius: var(--r-xl);
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1.3;
+  color: var(--dark-blue);
+}
+.focus__item.is-pending { font-weight: 400; font-size: 13px; }
+
+/* ---------- photo strip ---------- */
+.pstrip-band { padding: 64px 0; }
+.pstrip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.pstrip li { overflow: hidden; border-radius: var(--r-xl); aspect-ratio: 1 / 1; }
+.pstrip img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--t-slow) var(--ease-out); }
+.pstrip li:hover img { transform: scale(1.05); }
+
+/* ---------- project page template ---------- */
+.ptext { max-width: 720px; }
+.ptext p { font-size: 17px; line-height: 1.75; color: var(--dark-gray-2); }
+.ptext__pending { margin: 0; }
+.ptext__more { margin: 22px 0 0; }
+.textlink {
+  font-family: var(--font-head);
+  font-weight: 600;
+  color: var(--blue-4);
+  border-bottom: 1.5px solid rgba(26, 115, 232, .4);
+  padding-bottom: 1px;
+}
+.textlink:hover { border-bottom-color: var(--blue-4); }
+
+.gallery--project { grid-template-columns: repeat(3, 1fr); grid-auto-rows: 240px; }
+.gallery__item.is-placeholder { border-radius: var(--r-xl); }
+
+@media (max-width: 860px) {
+  .focus { grid-template-columns: repeat(3, 1fr); }
+  .pstrip { grid-template-columns: repeat(3, 1fr); }
+  .gallery--project { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 180px; }
+}
+@media (max-width: 640px) {
+  .focus { grid-template-columns: repeat(2, 1fr); }
+  .pstrip { grid-template-columns: repeat(2, 1fr); }
+  .pstrip li:last-child { display: none; }   /* keep the last row even */
+  .gallery--project { grid-template-columns: 1fr; grid-auto-rows: 220px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pstrip img { transition: none; }
+}
