@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMILS — MAYEIN</title>
+<meta name="description" content="SMILS is MAYEIN's SMART Libraries initiative: community libraries and a mobile library van where young people read, learn ICT skills and find mentors.">
+<link rel="icon" href="assets/asset_012.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/asset_014.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-smils">
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+
+    <a class="logo" href="index.html" aria-label="MAYEIN — back to homepage">
+      <img src="assets/asset_001.png" alt="MAYEIN — Mentors Assistance for Youth and Entrepreneurs Initiative">
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+
+        <li class="nav__item has-dropdown">
+          <button class="nav__link nav__link--toggle" aria-expanded="false">
+            About Us
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <ul class="dropdown">
+            <li><a href="#">Our Team</a></li>
+            <li><a href="#">Volunteer</a></li>
+          </ul>
+        </li>
+
+        <li class="nav__item has-dropdown">
+          <button class="nav__link nav__link--toggle" aria-expanded="false">
+            Programs
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <ul class="dropdown">
+            <li><a href="smils.html">SMILS</a></li>
+            <li><a href="#pillars">Education</a></li>
+            <li><a href="#pillars">Entrepreneurship</a></li>
+            <li><a href="#pillars">Gender Equity</a></li>
+            <li><a href="#pillars">Civic Engagement</a></li>
+          </ul>
+        </li>
+
+        <li><a class="nav__link" href="#">Latest Content</a></li>
+        <li><a class="nav__link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- stays outside .nav so it remains visible beside the burger on mobile -->
+    <a class="btn-donate" href="donate.html">Donate</a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================================================
+     SMILS PAGE — brief §7.5, build order #6.
+
+     Purpose (§7.5): give MAYEIN's flagship SMART Libraries initiative
+     the page it deserves. Text stays short; the photographs carry it.
+
+     Section order is the brief's:
+       hero · the journey · the libraries (+ the mobile library) ·
+       the programmes · impact + a student story · gallery ·
+       support SMILS (links to the Donate page)
+
+     STYLE: the hero reuses .dhero from the Donate page, the impact
+     band reuses the homepage's .impact/.stat, and the closing band is
+     the homepage's .cta — one pattern each, per Rule 5.
+
+     CONTENT STILL NEEDED — Rule 2 forbids inventing any of it, so each
+     of these is a visible, dashed "awaiting" placeholder, not a guess:
+       · each library's location, offer and opening date ... Programmes
+       · mobile library van: photo, route, schedule ........ Programmes
+       · programme audiences and how to join ............... Programmes
+       · SMILS-specific impact figures ..................... Programmes (§8 #4)
+       · dates for the Eleyele library and the van ......... Programmes
+     Facts used as given: MAYEIN founded 2012 in Ibadan (brief §7.6);
+     Sir Victor Thorpe Library Space unveiled 23 May 2022 (the sign in
+     the photograph); Eleyele SMART Library Project "with Skills
+     Programmes & AI Tools for Youth" (the banner in the photograph).
+     ============================================================ -->
+
+<!-- ===================== 1. HERO (§7.5 — what SMILS is, in one sentence) ===================== -->
+<section class="dhero">
+  <div class="dhero__media" aria-hidden="true">
+    <img src="assets/asset_010.jpg" alt="" width="1920" height="1280" fetchpriority="high">
+  </div>
+
+  <div class="container dhero__inner">
+    <p class="eyebrow dhero__eyebrow">SMILS</p>
+    <h1 class="dhero__title">SMART Libraries for young Nigerians</h1>
+    <!-- Name explained on first use (§7.5 checklist). -->
+    <p class="dhero__lead">
+      SMILS is MAYEIN&rsquo;s SMART Libraries initiative &mdash; community libraries and a
+      mobile library van where young people read, learn computer skills and find mentors.
+    </p>
+    <a class="dhero__jump" href="#journey">See how it grew</a>
+  </div>
+</section>
+
+<!-- ===================== 2. THE JOURNEY (§7.5 — a timeline, not a paragraph) ===================== -->
+<!-- Vertical timeline, one photo and one sentence per milestone, as the
+     brief suggests (§7.6). Easy to keep adding to: copy an <li>. -->
+<section class="band band--white" id="journey">
+  <div class="container">
+    <div class="dsection__head" data-reveal>
+      <p class="eyebrow">The journey</p>
+      <h2 class="section-title">From one idea to a library on wheels</h2>
+    </div>
+
+    <ol class="tl">
+
+      <li class="tl__item" data-reveal>
+        <span class="tl__date">2012</span>
+        <div class="tl__card tl__card--text">
+          <h3 class="tl__title">MAYEIN begins in Ibadan</h3>
+          <p>Founded to mentor young people and entrepreneurs.</p>
+        </div>
+      </li>
+
+      <li class="tl__item" data-reveal>
+        <span class="tl__date">23 May 2022</span>
+        <div class="tl__card">
+          <img class="tl__img" src="assets/asset_021.jpg"
+               alt="Guests gathered beneath the Sir Victor Thorpe Library Space sign at its unveiling" loading="lazy">
+          <div class="tl__text">
+            <h3 class="tl__title">Sir Victor Thorpe Library Space is unveiled</h3>
+            <p>In MAYEIN&rsquo;s tenth-anniversary year, a library space is named for Sir Victor Thorpe.</p>
+          </div>
+        </div>
+      </li>
+
+      <li class="tl__item" data-reveal>
+        <span class="tl__date is-pending" data-pending>Date to be confirmed</span>
+        <div class="tl__card">
+          <img class="tl__img" src="assets/asset_006.jpeg"
+               alt="Community members outside the SMART Library Project in Eleyele, Ibadan" loading="lazy">
+          <div class="tl__text">
+            <h3 class="tl__title">The SMART Library opens in Eleyele</h3>
+            <p>Skills programmes and AI tools for young people in Eleyele, Ibadan.</p>
+          </div>
+        </div>
+      </li>
+
+      <li class="tl__item" data-reveal>
+        <span class="tl__date is-pending" data-pending>Date to be confirmed</span>
+        <div class="tl__card">
+          <div class="tl__img is-placeholder" role="img" aria-label="Photograph of the mobile library van to come">
+            <span class="placeholder__tag">IMAGE NEEDED</span>
+            <span class="placeholder__note">08_SMILS &mdash; mobile library van</span>
+          </div>
+          <div class="tl__text">
+            <h3 class="tl__title">The mobile library takes to the road</h3>
+            <p>SMILS leaves the building and goes out to meet young people.</p>
+          </div>
+        </div>
+      </li>
+
+      <li class="tl__item tl__item--now" data-reveal>
+        <span class="tl__date">Today</span>
+        <div class="tl__card">
+          <img class="tl__img" src="assets/asset_016.jpg"
+               alt="Students at laptops during the Oyo e-Literacy Project" loading="lazy">
+          <div class="tl__text">
+            <h3 class="tl__title">Still growing</h3>
+            <p>More young people, more shelves, more screens &mdash; and room for you.</p>
+          </div>
+        </div>
+      </li>
+
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== 3. THE LIBRARIES (§7.5 — a card per location) ===================== -->
+<!-- TODO(content): name, location, what it offers and when it opened,
+     per library — Programmes. Only the two libraries visible in the
+     photographs are named; the third card holds the place for the rest. -->
+<section class="band band--light" id="libraries">
+  <div class="container">
+    <div class="dsection__head" data-reveal>
+      <p class="eyebrow">The libraries</p>
+      <h2 class="section-title">Find a SMART Library</h2>
+    </div>
+
+    <ul class="libs" data-reveal data-reveal-delay="80">
+
+      <li class="lib">
+        <img class="lib__img" src="assets/asset_021.jpg"
+             alt="Guests beside the Sir Victor Thorpe Library Space sign" loading="lazy">
+        <div class="lib__body">
+          <h3 class="lib__title">Sir Victor Thorpe Library Space</h3>
+          <dl class="lib__facts">
+            <div><dt>Where</dt><dd class="is-pending" data-pending>Location to be confirmed</dd></div>
+            <div><dt>Offers</dt><dd class="is-pending" data-pending>Awaiting Programmes</dd></div>
+            <div><dt>Opened</dt><dd>Unveiled 23 May 2022</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="lib">
+        <img class="lib__img" src="assets/asset_015.jpg"
+             alt="The SMART Library Project banner above the entrance in Eleyele, Ibadan" loading="lazy">
+        <div class="lib__body">
+          <h3 class="lib__title">Eleyele SMART Library</h3>
+          <dl class="lib__facts">
+            <div><dt>Where</dt><dd>Eleyele, Ibadan</dd></div>
+            <div><dt>Offers</dt><dd>Skills programmes and AI tools for youth</dd></div>
+            <div><dt>Opened</dt><dd class="is-pending" data-pending>Date to be confirmed</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <li class="lib">
+        <div class="lib__img is-placeholder" role="img" aria-label="Photograph of a further library to come">
+          <span class="placeholder__tag">IMAGE NEEDED</span>
+          <span class="placeholder__note">08_SMILS &mdash; wide shot of each library</span>
+        </div>
+        <div class="lib__body">
+          <h3 class="lib__title is-pending" data-pending>More libraries &mdash; list awaiting Programmes</h3>
+          <dl class="lib__facts">
+            <div><dt>Where</dt><dd class="is-pending" data-pending>To be confirmed</dd></div>
+            <div><dt>Offers</dt><dd class="is-pending" data-pending>To be confirmed</dd></div>
+            <div><dt>Opened</dt><dd class="is-pending" data-pending>To be confirmed</dd></div>
+          </dl>
+        </div>
+      </li>
+
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== 3b. THE MOBILE LIBRARY (§7.5 — its own mention) ===================== -->
+<!-- Reuses the homepage's .smils__grid split. TODO(copy): the sentence is
+     built from the homepage SMILS copy ("a mobile library van running ICT
+     training, CBT preparation, reading activities and mentoring").
+     Route, schedule and the photo of the van are Programmes' to supply. -->
+<section class="band band--white" id="mobile-library">
+  <div class="container smils__grid">
+
+    <div class="smils__text" data-reveal>
+      <p class="eyebrow">On the road</p>
+      <h2 class="section-title">The mobile library</h2>
+      <p>
+        Not every young person lives near a library, so SMILS brings one to them &mdash; a
+        van that carries the same reading, computer skills and mentoring out to the
+        community.
+      </p>
+      <p class="van__route is-pending" data-pending>Where it goes and when &mdash; awaiting Programmes</p>
+    </div>
+
+    <figure class="smils__media van__media is-placeholder" data-reveal data-reveal-delay="140"
+            role="img" aria-label="Photograph of the mobile library van to come">
+      <span class="placeholder__tag">IMAGE NEEDED</span>
+      <span class="placeholder__note">08_SMILS &mdash; the mobile library van</span>
+    </figure>
+
+  </div>
+</section>
+
+<!-- ===================== 4. THE PROGRAMMES (§7.5 — a card each) ===================== -->
+<!-- Five programmes, the brief's list. The one-line description is the
+     structure; "who it's for" and "how to join" are facts about real
+     enrolment, so they stay flagged until Programmes supplies them. -->
+<section class="band band--light" id="programmes">
+  <div class="container">
+    <div class="dsection__head" data-reveal>
+      <p class="eyebrow">The programmes we run</p>
+      <h2 class="section-title">What happens inside</h2>
+    </div>
+
+    <ul class="progs" data-reveal data-reveal-delay="80">
+
+      <li class="prog">
+        <h3 class="prog__title">ICT training</h3>
+        <p>Hands-on computer skills, learned on real devices.</p>
+        <dl class="prog__facts">
+          <div><dt>Who it&rsquo;s for</dt><dd class="is-pending" data-pending>Awaiting Programmes</dd></div>
+          <div><dt>How to join</dt><dd class="is-pending" data-pending>Awaiting Programmes</dd></div>
+        </dl>
+      </li>
+
+      <li class="prog">
+        <h3 class="prog__title">CBT preparation</h3>
+        <p>Practice for computer-based exams, before the day that counts.</p>
+        <dl class="prog__facts">
+          <div><dt>Who it&rsquo;s for</dt><dd class="is-pending" data-pending>Awaiting Programmes</dd></div>
+          <div><dt>How to join</dt><dd class="is-pending" data-pending>Awaiting Programmes</dd></div>
+        </dl>
+      </li>
+
+      <li class="prog">
+        <h3 class="prog__title">Reading activities</h3>
+        <p>Reading sessions that put a good book in a young person&rsquo;s hands.</p>
+        <dl class="prog__facts">
+          <div><dt>Who it&rsquo;s for</dt><dd class="is-pending" data-pending>Awaiting Programmes</dd></div>
+          <div><dt>How to join</dt><dd class="is-pending" data-pending>Awaiting Programmes</dd></div>
+        </dl>
+      </li>
+
+      <li class="prog">
+        <h3 class="prog__title">Mentoring</h3>
+        <p>Time with someone who has been where you are heading.</p>
+        <dl class="prog__facts">
+          <div><dt>Who it&rsquo;s for</dt><dd class="is-pending" data-pending>Awaiting Programmes</dd></div>
+          <div><dt>How to join</dt><dd class="is-pending" data-pending>Awaiting Programmes</dd></div>
+        </dl>
+      </li>
+
+      <li class="prog">
+        <h3 class="prog__title">Holiday cohorts</h3>
+        <p>Structured learning that fills the school holidays.</p>
+        <dl class="prog__facts">
+          <div><dt>Who it&rsquo;s for</dt><dd class="is-pending" data-pending>Awaiting Programmes</dd></div>
+          <div><dt>How to join</dt><dd class="is-pending" data-pending>Awaiting Programmes</dd></div>
+        </dl>
+      </li>
+
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== 5. IMPACT (§7.5 — numbers) ===================== -->
+<!-- FIGURES NEEDED — §8 decision #4, owner: Programmes. The homepage
+     numbers (29,000 beneficiaries, 286 schools...) are MAYEIN-wide, not
+     SMILS's, so they are not reused here: that would claim them for the
+     libraries. Replace each dash with a number and add
+     data-count-to="<number>" for the count-up. -->
+<section class="impact band band--navy" id="impact">
+  <div class="container">
+    <div class="impact__head" data-reveal>
+      <p class="eyebrow">Our impact</p>
+      <h2 class="impact__title">SMILS, in numbers</h2>
+    </div>
+
+    <ul class="impact__grid impact__grid--3">
+      <li class="stat" data-reveal>
+        <span class="stat__num">&mdash;</span>
+        <span class="stat__label">Libraries</span>
+        <span class="stat__note">Awaiting Programmes</span>
+      </li>
+      <li class="stat" data-reveal data-reveal-delay="100">
+        <span class="stat__num">&mdash;</span>
+        <span class="stat__label">Young people reached</span>
+        <span class="stat__note">Awaiting Programmes</span>
+      </li>
+      <li class="stat" data-reveal data-reveal-delay="200">
+        <span class="stat__num">&mdash;</span>
+        <span class="stat__label">Books on the shelves</span>
+        <span class="stat__note">Awaiting Programmes</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== 5b. A STUDENT'S STORY (§7.5 — first person) ===================== -->
+<!-- Source: the testimonials on the current homepage, as the brief says
+     (§7.5, §7.3 item 10: "the full-length quotes can move to the SMILS
+     or About page rather than being lost"). Quoted word for word.
+     TODO(copy): sign-off, and consent for the named students (§4.4). -->
+<section class="band band--white" id="story">
+  <div class="container story">
+
+    <figure class="story__media" data-reveal>
+      <img src="assets/asset_020.jpg"
+           alt="Students in a MAYEIN classroom with their hands raised, smiling" loading="lazy">
+    </figure>
+
+    <div class="story__text" data-reveal data-reveal-delay="140">
+      <p class="eyebrow">In their words</p>
+      <blockquote class="story__quote">
+        <p>
+          I am the first child in my family and the first to be computer literate through the
+          MAYEIN Oyo E-Literacy project at the MAYEIN Youth Centre in my community.
+          Afterward, I introduced my immediate younger brother to the training.
+        </p>
+        <footer><cite>Samad Wahab</cite> &middot; Ojoo High School, SSS 2</footer>
+      </blockquote>
+
+      <blockquote class="story__quote story__quote--small">
+        <p>
+          Before MAYEIN came to our school, I knew nothing about the computer.
+          But now, I have a better knowledge of it.
+        </p>
+        <footer><cite>Christopher Blessing</cite> &middot; Methodist Secondary, SSS 2</footer>
+      </blockquote>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== 6. GALLERY (§7.5 — the libraries in use) ===================== -->
+<section class="band band--light" id="gallery">
+  <div class="container">
+    <div class="dsection__head" data-reveal>
+      <p class="eyebrow">In use</p>
+      <h2 class="section-title">The libraries, lived in</h2>
+    </div>
+
+    <ul class="gallery" data-reveal data-reveal-delay="80">
+      <li class="gallery__item gallery__item--big">
+        <img src="assets/asset_010.jpg" alt="Young people studying together at tables in a SMART Library, beside full bookshelves" loading="lazy">
+      </li>
+      <li class="gallery__item">
+        <img src="assets/asset_008.jpg" alt="A facilitator helping two students at their laptops" loading="lazy">
+      </li>
+      <li class="gallery__item">
+        <img src="assets/asset_017.jpg" alt="A MAYEIN mentor talking with children around a laptop" loading="lazy">
+      </li>
+      <li class="gallery__item">
+        <img src="assets/asset_005.jpg" alt="A facilitator guiding students through a digital literacy session" loading="lazy">
+      </li>
+      <li class="gallery__item">
+        <img src="assets/asset_003.jpg" alt="MAYEIN volunteers and staff smiling, holding up leaflets" loading="lazy">
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== 7. SUPPORT SMILS (§7.5 — links to the Donate page) ===================== -->
+<!-- Same .cta band as the homepage so the footer wave carries on from it.
+     The link carries ?cause=SMILS, which the Donate page reads to
+     preselect "SMILS" in its cause picker. -->
+<section class="cta" id="cta">
+  <div class="container">
+    <h2 class="cta__title" data-reveal>Support SMILS</h2>
+    <p class="cta__lead" data-reveal data-reveal-delay="80">
+      Help keep the shelves full, the computers running and the van on the road.
+    </p>
+    <div class="cta__actions" data-reveal data-reveal-delay="160">
+      <a class="btn btn--solid" href="donate.html?cause=SMILS#bank">Support SMILS</a>
+      <a class="btn btn--ghost" href="volunteer.html">Volunteer</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== GLOBAL FOOTER =====================
+     Keep this block identical on every page. Once there is more than
+     one page, move it to a shared include rather than copying it.
+     ========================================================== -->
+<footer class="site-footer" id="contact">
+
+  <!-- asset_011 / asset_11_...svg — navy curve carrying the CTA band
+       down into the footer -->
+  <div class="site-footer__wave" aria-hidden="true">
+    <svg width="100%" height="100" viewBox="0 0 1280 140" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <g fill="#000066"><path d="M320 28C160 28 80 49 0 70V0h1280v70c-80 21-160 42-320 42-320 0-320-84-640-84z"/></g>
+    </svg>
+  </div>
+
+  <!-- ---------- four columns ---------- -->
+  <div class="container footer__cols">
+
+    <!-- 1. brand -->
+    <div class="footer__col footer__col--brand" data-reveal>
+      <a class="footer__logo" href="index.html" aria-label="MAYEIN — back to homepage">
+        <img src="assets/asset_001.png" alt="MAYEIN — Mentors Assistance for Youth and Entrepreneurs Initiative">
+      </a>
+      <p class="footer__about">
+        A Nigerian nonprofit advancing positive youth development through education,
+        entrepreneurship, gender equity and civic engagement.<br>
+        Headquartered in Ibadan, reaching young people across 15 states.
+      </p>
+
+      <ul class="socials">
+        <li><a href="https://www.facebook.com/map2mayein" target="_blank" rel="noopener noreferrer" aria-label="MAYEIN on Facebook" class="social social--fb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9V7.5c0-.9.3-1.5 1.7-1.5H17V3.1A22 22 0 0 0 14.8 3C12.3 3 10.6 4.5 10.6 7.2V9H8v3.3h2.6V21H14v-8.7h2.6l.4-3.3z"/></svg></a></li>
+        <li><a href="https://x.com/mayeinorg" target="_blank" rel="noopener noreferrer" aria-label="MAYEIN on X" class="social social--x"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h4.2l4.6 6.2L17.2 3H21l-7.1 8 7.4 10h-4.2l-5-6.7L6.4 21H3l7.5-8.5z"/></svg></a></li>
+        <li><a href="https://www.instagram.com/mayeinorg" target="_blank" rel="noopener noreferrer" aria-label="MAYEIN on Instagram" class="social social--ig"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.8" y="3.8" width="16.4" height="16.4" rx="4.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.1" cy="6.9" r="1.2"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/mayein-organisation/" target="_blank" rel="noopener noreferrer" aria-label="MAYEIN on LinkedIn" class="social social--li"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.9 20H3.6V9.2h3.3zM5.2 7.7a1.9 1.9 0 1 1 0-3.8 1.9 1.9 0 0 1 0 3.8zM20.4 20h-3.3v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V20H10V9.2h3.1v1.5h.1a3.5 3.5 0 0 1 3.1-1.7c3.3 0 3.9 2.2 3.9 5z"/></svg></a></li>
+        <!-- YouTube icon intentionally omitted: MAYEIN has no channel yet.
+             Add it back here once a real URL exists. -->
+      </ul>
+    </div>
+
+    <!-- 2. quick links -->
+    <nav class="footer__col" aria-label="Quick links" data-reveal data-reveal-delay="80">
+      <h3 class="footer__heading">Quick Links</h3>
+      <ul class="footer__links">
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Team</a></li>
+        <li><a href="smils.html">SMILS</a></li>
+        <li><a href="donate.html">Donate</a></li>
+      </ul>
+    </nav>
+
+    <!-- 3. more -->
+    <nav class="footer__col" aria-label="More" data-reveal data-reveal-delay="160">
+      <h3 class="footer__heading">More</h3>
+      <ul class="footer__links">
+        <li><a href="#">Latest Content</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Volunteer</a></li>
+      </ul>
+    </nav>
+
+    <!-- 4. contact — all three locations -->
+    <div class="footer__col footer__col--contact" data-reveal data-reveal-delay="240">
+      <h3 class="footer__heading">Contact</h3>
+
+      <ul class="footer__contact">
+        <li>
+          <span class="footer__label">Headquarters</span>
+          <address>48, Adeyi Avenue, Old Bodija, Ibadan, Nigeria</address>
+        </li>
+        <li>
+          <span class="footer__label">MAYEIN Youth Centre</span>
+          <address>18, Zone 7, Alafia Estate, Alaka, Ojoo, Ibadan</address>
+        </li>
+        <li>
+          <span class="footer__label">MAYEIN H.E.E.D</span>
+          <address>SW9//844B Mko Abiola Way, Ring Road, Ibadan</address>
+        </li>
+      </ul>
+
+      <ul class="footer__contact footer__contact--direct">
+        <li><a href="tel:+2348110198698">+234 811 019 8698</a></li>
+        <li><a href="mailto:info@mayein.org">info@mayein.org</a></li>
+        <li><span class="footer__hours">Mon &ndash; Fri, 9AM &ndash; 5PM</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ---------- bottom bar ---------- -->
+  <div class="footer__bar">
+    <div class="container footer__bar-inner">
+      <p>&copy; <span id="year">2026</span> MAYEIN. All rights reserved.</p>
+      <p class="footer__legal">
+        Registered in Nigeria &middot; CAC/IT/NO 52811 &middot;
+        Special Consultative Status with the UN Economic and Social Council (2021)
+      </p>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

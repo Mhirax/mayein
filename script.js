@@ -598,6 +598,16 @@
       });
     });
 
+    /* arriving from "Support SMILS" (smils.html) with ?cause=SMILS -
+       open on that card rather than the default one */
+    var wanted = (location.search.match(/[?&]cause=([^&#]*)/) || [])[1];
+    if (wanted) {
+      wanted = decodeURIComponent(wanted).toLowerCase();
+      cards.forEach(function (c) {
+        if ((c.getAttribute('data-cause') || '').toLowerCase() === wanted) select(c);
+      });
+    }
+
     if (formCause) {
       formCause.addEventListener('change', function () { formCause.dataset.touched = '1'; });
     }
