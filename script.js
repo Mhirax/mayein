@@ -768,6 +768,46 @@
   }
 
   /* ==========================================================
+     13. LATEST CONTENT — CLICK-TO-PLAY VIDEO  (brief §7.10)
+     A thumbnail that loads nothing from YouTube until it is
+     clicked, so the page stays fast. Each .vid carries its video
+     in data-yt="<11-character id>"; empty means "no video yet"
+     and the button stays disabled. youtube-nocookie keeps the
+     embed from setting cookies before the viewer has chosen to
+     play. YouTube's own thumbnail is used unless the .vid already
+     holds an <img>.
+     ========================================================== */
+  function initVideos() {
+    var vids = $$('.vid[data-yt]');
+    if (!vids.length) return;
+
+    vids.forEach(function (box) {
+      var id = (box.getAttribute('data-yt') || '').trim();
+      var btn = $('.vid__btn', box);
+      if (!id || !btn) return;            /* placeholder: nothing to wire */
+
+      var thumb = $('.vid__thumb', box);
+      if (thumb && !$('img', thumb)) {
+        thumb.classList.remove('is-placeholder');
+        thumb.innerHTML = '<img src="https://i.ytimg.com/vi/' + encodeURIComponent(id) +
+          '/hqdefault.jpg" alt="" loading="lazy">';
+      }
+      btn.disabled = false;
+      btn.setAttribute('aria-label', 'Play video');
+
+      btn.addEventListener('click', function () {
+        var frame = document.createElement('iframe');
+        frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0';
+        frame.title = 'MAYEIN video';
+        frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        frame.setAttribute('allowfullscreen', '');
+        box.replaceChild(frame, btn);
+        frame.focus();
+      });
+    });
+  }
+
+  /* ==========================================================
      10. BOOT
      ========================================================== */
   function init() {
@@ -786,6 +826,9 @@
     initCauses();
     initCopy();
     initDonateForm();
+
+    /* latest content page */
+    initVideos();
 
     initSmoothScroll(headerApi);
   }

@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Team — MAYEIN</title>
+<meta name="description" content="The people behind MAYEIN: our founder, core team, board and advisors, interns and volunteers.">
+<link rel="icon" href="assets/asset_012.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/asset_014.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-team">
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+
+    <a class="logo" href="index.html" aria-label="MAYEIN — back to homepage">
+      <img src="assets/asset_001.png" alt="MAYEIN — Mentors Assistance for Youth and Entrepreneurs Initiative">
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+
+        <li class="nav__item has-dropdown">
+          <button class="nav__link nav__link--toggle" aria-expanded="false">
+            About Us
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <ul class="dropdown">
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="#">Volunteer</a></li>
+          </ul>
+        </li>
+
+        <li class="nav__item has-dropdown">
+          <button class="nav__link nav__link--toggle" aria-expanded="false">
+            Programs
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <ul class="dropdown">
+            <li><a href="smils.html">SMILS</a></li>
+            <li><a href="#pillars">Education</a></li>
+            <li><a href="#pillars">Entrepreneurship</a></li>
+            <li><a href="#pillars">Gender Equity</a></li>
+            <li><a href="#pillars">Civic Engagement</a></li>
+          </ul>
+        </li>
+
+        <li><a class="nav__link" href="latest-content.html">Latest Content</a></li>
+        <li><a class="nav__link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- stays outside .nav so it remains visible beside the burger on mobile -->
+    <a class="btn-donate" href="donate.html">Donate</a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================================================
+     OUR TEAM PAGE — brief §7.8, build order #8.
+     Purpose: put faces to the organisation. Donors fund people, not logos.
+
+     Order is the brief's: title band · founder/CEO feature · core team
+     grid · board & advisors grid · interns & volunteers by year ·
+     "Join the team" call to action.
+
+     NOTHING ABOUT ANY PERSON IS WRITTEN HERE. Names, roles, photographs
+     and bios are exactly the facts Rule 2 forbids guessing, and §7.8
+     requires each to be "signed off by each person". Every card is the
+     same shape — a portrait slot, a name, a role — so the grid is
+     finished and only the data is missing.
+
+     TO FILL IN (one <li class="person"> per person):
+       · drop the photo in assets/ as Firstname-Lastname.jpg, 800 x 1000
+         portrait — every photo the same size and crop is what keeps the
+         page from looking messy (§7.8)
+       · replace the "Name" and "Role" placeholders; add the country in
+         a <span class="person__country"> only where wanted
+       · copy the card block, never retype it, and check for duplicates
+         before publishing
+     SOCIAL ICONS are deliberately absent. §7.8: add one per person only
+     where a real profile exists; omit it rather than link nowhere.
+     OPTIONAL "click a card to expand a short bio" is not built — there
+     are no bios yet to expand.
+     ============================================================ -->
+
+<!-- ===================== 1. PAGE TITLE BAND ===================== -->
+<section class="dhero dhero--band">
+  <div class="dhero__media" aria-hidden="true">
+    <img src="assets/asset_017.jpg" alt="" width="1200" height="800" fetchpriority="high">
+  </div>
+  <div class="container dhero__inner">
+    <p class="eyebrow dhero__eyebrow">The people</p>
+    <h1 class="dhero__title dhero__title--wide">Our Team</h1>
+  </div>
+</section>
+
+<!-- ===================== 2. FOUNDER / CEO FEATURE (large photo, longer bio) ===================== -->
+<section class="band band--white" id="founder">
+  <div class="container story">
+
+    <figure class="story__media" data-reveal>
+      <div class="person__photo person__photo--feature is-placeholder" role="img" aria-label="Founder portrait to come">
+        <span class="placeholder__tag">PHOTO NEEDED</span>
+        <span class="placeholder__note">06_Our_Team &mdash; founder portrait</span>
+      </div>
+    </figure>
+
+    <div class="story__text" data-reveal data-reveal-delay="140">
+      <p class="eyebrow">Founder &amp; CEO</p>
+      <h2 class="section-title"><span class="is-pending" data-pending>Name &mdash; awaiting the team</span></h2>
+      <!-- TODO(copy): the founder's longer bio, in their own voice, approved
+           by them. About 150 words. -->
+      <p class="ptext__pending"><span class="is-pending" data-pending>Longer bio &mdash; awaiting the founder</span></p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== 3. CORE TEAM (3–4 columns) ===================== -->
+<section class="band band--light" id="core-team">
+  <div class="container">
+    <div class="dsection__head" data-reveal>
+      <p class="eyebrow">Core team</p>
+      <h2 class="section-title">The people who run it</h2>
+    </div>
+      <ul class="people">
+        <li class="person" data-reveal>
+          <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
+            <span class="placeholder__tag">PHOTO NEEDED</span>
+            <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
+          </div>
+          <h3 class="person__name"><span class="is-pending" data-pending>Name</span></h3>
+          <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
+        </li>
+        <li class="person" data-reveal data-reveal-delay="80">
+          <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
+            <span class="placeholder__tag">PHOTO NEEDED</span>
+            <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
+          </div>
+          <h3 class="person__name"><span class="is-pending" data-pending>Name</span></h3>
+          <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
+        </li>
+        <li class="person" data-reveal data-reveal-delay="160">
+          <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
+            <span class="placeholder__tag">PHOTO NEEDED</span>
+            <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
+          </div>
+          <h3 class="person__name"><span class="is-pending" data-pending>Name</span></h3>
+          <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
+        </li>
+        <li class="person" data-reveal data-reveal-delay="240">
+          <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
+            <span class="placeholder__tag">PHOTO NEEDED</span>
+            <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
+          </div>
+          <h3 class="person__name"><span class="is-pending" data-pending>Name</span></h3>
+          <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
+        </li>
+      </ul>
+  </div>
+</section>
+
+<!-- ===================== 4. BOARD / ADVISORS ===================== -->
+<section class="band band--white" id="board">
+  <div class="container">
+    <div class="dsection__head" data-reveal>
+      <p class="eyebrow">Board &amp; advisors</p>
+      <h2 class="section-title">Who guides us</h2>
+    </div>
+      <ul class="people">
+        <li class="person" data-reveal>
+          <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
+            <span class="placeholder__tag">PHOTO NEEDED</span>
+            <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
+          </div>
+          <h3 class="person__name"><span class="is-pending" data-pending>Name</span></h3>
+          <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
+        </li>
+        <li class="person" data-reveal data-reveal-delay="80">
+          <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
+            <span class="placeholder__tag">PHOTO NEEDED</span>
+            <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
+          </div>
+          <h3 class="person__name"><span class="is-pending" data-pending>Name</span></h3>
+          <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
+        </li>
+        <li class="person" data-reveal data-reveal-delay="160">
+          <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
+            <span class="placeholder__tag">PHOTO NEEDED</span>
+            <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
+          </div>
+          <h3 class="person__name"><span class="is-pending" data-pending>Name</span></h3>
+          <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
+        </li>
+        <li class="person" data-reveal data-reveal-delay="240">
+          <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
+            <span class="placeholder__tag">PHOTO NEEDED</span>
+            <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
+          </div>
+          <h3 class="person__name"><span class="is-pending" data-pending>Name</span></h3>
+          <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
+        </li>
+      </ul>
+  </div>
+</section>
+
+<!-- ===================== 5. INTERNS & VOLUNTEERS, GROUPED BY YEAR ===================== -->
+<!-- One block per year, newest first. Copy the block for each new year. -->
+<section class="band band--light" id="interns">
+  <div class="container">
+    <div class="dsection__head" data-reveal>
+      <p class="eyebrow">Interns &amp; volunteers</p>
+      <h2 class="section-title">Those who gave their time</h2>
+    </div>
+
+    <h3 class="people__year" data-reveal><span class="is-pending" data-pending>Year &mdash; awaiting Comms</span></h3>
+      <ul class="people">
+        <li class="person" data-reveal>
+          <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
+            <span class="placeholder__tag">PHOTO NEEDED</span>
+            <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
+          </div>
+          <h3 class="person__name"><span class="is-pending" data-pending>Name</span></h3>
+          <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
+        </li>
+        <li class="person" data-reveal data-reveal-delay="80">
+          <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
+            <span class="placeholder__tag">PHOTO NEEDED</span>
+            <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
+          </div>
+          <h3 class="person__name"><span class="is-pending" data-pending>Name</span></h3>
+          <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
+        </li>
+        <li class="person" data-reveal data-reveal-delay="160">
+          <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
+            <span class="placeholder__tag">PHOTO NEEDED</span>
+            <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
+          </div>
+          <h3 class="person__name"><span class="is-pending" data-pending>Name</span></h3>
+          <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
+        </li>
+        <li class="person" data-reveal data-reveal-delay="240">
+          <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
+            <span class="placeholder__tag">PHOTO NEEDED</span>
+            <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
+          </div>
+          <h3 class="person__name"><span class="is-pending" data-pending>Name</span></h3>
+          <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
+        </li>
+      </ul>
+  </div>
+</section>
+
+<!-- ===================== 6. "JOIN THE TEAM" CALL TO ACTION → Volunteer page ===================== -->
+<!-- Same .cta band as every other page, so the footer wave carries on from
+     it. The line is built from the volunteering routes already published
+     on the Donate page (mentoring, reading sessions, ICT tutoring, events). -->
+<section class="cta" id="cta">
+  <div class="container">
+    <h2 class="cta__title" data-reveal>Join the team</h2>
+    <p class="cta__lead" data-reveal data-reveal-delay="80">
+      Mentor, tutor, read with children or help at an event &mdash; there&rsquo;s a place for your time.
+    </p>
+    <div class="cta__actions" data-reveal data-reveal-delay="160">
+      <a class="btn btn--solid" href="volunteer.html">Volunteer with us</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== GLOBAL FOOTER =====================
+     Keep this block identical on every page. Once there is more than
+     one page, move it to a shared include rather than copying it.
+     ========================================================== -->
+<footer class="site-footer" id="contact">
+
+  <!-- asset_011 / asset_11_...svg — navy curve carrying the CTA band
+       down into the footer -->
+  <div class="site-footer__wave" aria-hidden="true">
+    <svg width="100%" height="100" viewBox="0 0 1280 140" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <g fill="#000066"><path d="M320 28C160 28 80 49 0 70V0h1280v70c-80 21-160 42-320 42-320 0-320-84-640-84z"/></g>
+    </svg>
+  </div>
+
+  <!-- ---------- four columns ---------- -->
+  <div class="container footer__cols">
+
+    <!-- 1. brand -->
+    <div class="footer__col footer__col--brand" data-reveal>
+      <a class="footer__logo" href="index.html" aria-label="MAYEIN — back to homepage">
+        <img src="assets/asset_001.png" alt="MAYEIN — Mentors Assistance for Youth and Entrepreneurs Initiative">
+      </a>
+      <p class="footer__about">
+        A Nigerian nonprofit advancing positive youth development through education,
+        entrepreneurship, gender equity and civic engagement.<br>
+        Headquartered in Ibadan, reaching young people across 15 states.
+      </p>
+
+      <ul class="socials">
+        <li><a href="https://www.facebook.com/map2mayein" target="_blank" rel="noopener noreferrer" aria-label="MAYEIN on Facebook" class="social social--fb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9V7.5c0-.9.3-1.5 1.7-1.5H17V3.1A22 22 0 0 0 14.8 3C12.3 3 10.6 4.5 10.6 7.2V9H8v3.3h2.6V21H14v-8.7h2.6l.4-3.3z"/></svg></a></li>
+        <li><a href="https://x.com/mayeinorg" target="_blank" rel="noopener noreferrer" aria-label="MAYEIN on X" class="social social--x"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h4.2l4.6 6.2L17.2 3H21l-7.1 8 7.4 10h-4.2l-5-6.7L6.4 21H3l7.5-8.5z"/></svg></a></li>
+        <li><a href="https://www.instagram.com/mayeinorg" target="_blank" rel="noopener noreferrer" aria-label="MAYEIN on Instagram" class="social social--ig"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.8" y="3.8" width="16.4" height="16.4" rx="4.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.1" cy="6.9" r="1.2"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/mayein-organisation/" target="_blank" rel="noopener noreferrer" aria-label="MAYEIN on LinkedIn" class="social social--li"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.9 20H3.6V9.2h3.3zM5.2 7.7a1.9 1.9 0 1 1 0-3.8 1.9 1.9 0 0 1 0 3.8zM20.4 20h-3.3v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V20H10V9.2h3.1v1.5h.1a3.5 3.5 0 0 1 3.1-1.7c3.3 0 3.9 2.2 3.9 5z"/></svg></a></li>
+        <!-- YouTube icon intentionally omitted: MAYEIN has no channel yet.
+             Add it back here once a real URL exists. -->
+      </ul>
+    </div>
+
+    <!-- 2. quick links -->
+    <nav class="footer__col" aria-label="Quick links" data-reveal data-reveal-delay="80">
+      <h3 class="footer__heading">Quick Links</h3>
+      <ul class="footer__links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="smils.html">SMILS</a></li>
+        <li><a href="donate.html">Donate</a></li>
+      </ul>
+    </nav>
+
+    <!-- 3. more -->
+    <nav class="footer__col" aria-label="More" data-reveal data-reveal-delay="160">
+      <h3 class="footer__heading">More</h3>
+      <ul class="footer__links">
+        <li><a href="latest-content.html">Latest Content</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Volunteer</a></li>
+      </ul>
+    </nav>
+
+    <!-- 4. contact — all three locations -->
+    <div class="footer__col footer__col--contact" data-reveal data-reveal-delay="240">
+      <h3 class="footer__heading">Contact</h3>
+
+      <ul class="footer__contact">
+        <li>
+          <span class="footer__label">Headquarters</span>
+          <address>48, Adeyi Avenue, Old Bodija, Ibadan, Nigeria</address>
+        </li>
+        <li>
+          <span class="footer__label">MAYEIN Youth Centre</span>
+          <address>18, Zone 7, Alafia Estate, Alaka, Ojoo, Ibadan</address>
+        </li>
+        <li>
+          <span class="footer__label">MAYEIN H.E.E.D</span>
+          <address>SW9//844B Mko Abiola Way, Ring Road, Ibadan</address>
+        </li>
+      </ul>
+
+      <ul class="footer__contact footer__contact--direct">
+        <li><a href="tel:+2348110198698">+234 811 019 8698</a></li>
+        <li><a href="mailto:info@mayein.org">info@mayein.org</a></li>
+        <li><span class="footer__hours">Mon &ndash; Fri, 9AM &ndash; 5PM</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ---------- bottom bar ---------- -->
+  <div class="footer__bar">
+    <div class="container footer__bar-inner">
+      <p>&copy; <span id="year">2026</span> MAYEIN. All rights reserved.</p>
+      <p class="footer__legal">
+        Registered in Nigeria &middot; CAC/IT/NO 52811 &middot;
+        Special Consultative Status with the UN Economic and Social Council (2021)
+      </p>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

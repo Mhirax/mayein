@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About MAYEIN — Our story</title>
+<meta name="description" content="MAYEIN is a Nigerian non-profit advancing positive youth development. Our story, our mission and vision, our approach and who recognises our work.">
+<link rel="icon" href="assets/asset_012.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/asset_014.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-about">
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+
+    <a class="logo" href="index.html" aria-label="MAYEIN — back to homepage">
+      <img src="assets/asset_001.png" alt="MAYEIN — Mentors Assistance for Youth and Entrepreneurs Initiative">
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+
+        <li class="nav__item has-dropdown">
+          <button class="nav__link nav__link--toggle" aria-expanded="false">
+            About Us
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <ul class="dropdown">
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="#">Volunteer</a></li>
+          </ul>
+        </li>
+
+        <li class="nav__item has-dropdown">
+          <button class="nav__link nav__link--toggle" aria-expanded="false">
+            Programs
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <ul class="dropdown">
+            <li><a href="smils.html">SMILS</a></li>
+            <li><a href="#pillars">Education</a></li>
+            <li><a href="#pillars">Entrepreneurship</a></li>
+            <li><a href="#pillars">Gender Equity</a></li>
+            <li><a href="#pillars">Civic Engagement</a></li>
+          </ul>
+        </li>
+
+        <li><a class="nav__link" href="latest-content.html">Latest Content</a></li>
+        <li><a class="nav__link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- stays outside .nav so it remains visible beside the burger on mobile -->
+    <a class="btn-donate" href="donate.html">Donate</a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================================================
+     ABOUT US PAGE — brief §7.7, build order #8.
+     Purpose: tell MAYEIN's story in a way that makes people care. This
+     page gets the depth that was cut from the homepage.
+
+     Order is the brief's: title band · founding story · timeline ·
+     mission, vision, values · our approach · recognition & partners ·
+     meet-the-team teaser · call to action.
+
+     REUSE (Rule 5): the title band is .dhero--band, the founding story
+     and team teaser are the SMILS page's .story split, the timeline is
+     its .tl, mission/vision is the homepage's .mv, the approach cards
+     are .prog and the recognition strip is the Donate page's .trust.
+
+     CONTENT STILL NEEDED — Rule 2 forbids inventing any of it, so each
+     is a dashed "awaiting" placeholder, never a guess:
+       · the founding story ("keep it human") ....... the founder / Comms
+       · a founder pull quote and portrait .......... the founder
+       · dates for the Rockefeller partnership, the
+         Eleyele library and the 23,000 milestone .... Programmes
+       · photos for 2012 and 2021 (05_About_Us) ..... Comms
+       · MAYEIN's values (the brief names none) ..... Comms
+       · one line per approach .................... Programmes
+       · the team teaser's wording ................ Comms
+     Facts used as given, all from the brief or MAYEIN's published
+     copy: founded 2012 in Ibadan · UN ECOSOC special consultative
+     status, 2021 · 10th anniversary and the Sir Victor Thorpe Library
+     Space, 2022 (unveiled 23 May, per the sign in the photograph) ·
+     Rockefeller Philanthropy partnership · 23,000+ young people ·
+     CAC/IT/NO 52811 · the mission and vision wording.
+     ALL DATES AND FACTS TO BE VERIFIED WITH THE TEAM BEFORE PUBLISHING
+     (§7.7 checklist).
+     ============================================================ -->
+
+<!-- ===================== 1. PAGE TITLE BAND ===================== -->
+<section class="dhero dhero--band">
+  <div class="dhero__media" aria-hidden="true">
+    <img src="assets/asset_003.jpg" alt="" width="1080" height="610" fetchpriority="high">
+  </div>
+  <div class="container dhero__inner">
+    <p class="eyebrow dhero__eyebrow">Our story</p>
+    <h1 class="dhero__title dhero__title--wide">About MAYEIN</h1>
+  </div>
+</section>
+
+<!-- ===================== 2. THE FOUNDING STORY (image left, text right) ===================== -->
+<section class="band band--white" id="founding">
+  <div class="container story">
+
+    <figure class="story__media" data-reveal>
+      <img src="assets/asset_002.jpg"
+           alt="Three MAYEIN beneficiaries holding branded bags outside the MAYEIN office"
+           width="1773" height="1182" loading="lazy">
+    </figure>
+
+    <div class="story__text" data-reveal data-reveal-delay="140">
+      <p class="eyebrow">Why MAYEIN was started</p>
+      <h2 class="section-title">It began in Ibadan, in 2012</h2>
+      <p>
+        MAYEIN is a Nigerian non-profit advancing positive youth development through
+        education, entrepreneurship, gender equity and civic engagement. It was founded in
+        Ibadan in 2012, and today has reached over 23,000 young people.
+      </p>
+      <!-- TODO(copy): the real founding story, in a human voice (§7.7). Why it
+           was started, by whom, and what they saw. About 150 words. Not
+           something to be drafted from the outside. -->
+      <p class="ptext__pending"><span class="is-pending" data-pending>The founding story, in the founder&rsquo;s own voice &mdash; awaiting the team</span></p>
+
+      <blockquote class="story__quote story__quote--small">
+        <p class="is-pending" data-pending>Founder pull quote &mdash; awaiting the founder</p>
+        <footer><span class="is-pending" data-pending>Founder name and role</span></footer>
+      </blockquote>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== 3. THE TIMELINE (6–10 milestones: year, photo, one sentence) ===================== -->
+<section class="band band--light" id="timeline">
+  <div class="container">
+    <div class="dsection__head" data-reveal>
+      <p class="eyebrow">Our journey</p>
+      <h2 class="section-title">Milestones along the way</h2>
+    </div>
+
+    <ol class="tl">
+
+      <li class="tl__item" data-reveal>
+        <span class="tl__date">2012</span>
+        <div class="tl__card">
+          <div class="tl__img is-placeholder" role="img" aria-label="Photograph from MAYEIN&rsquo;s founding to come">
+            <span class="placeholder__tag">IMAGE NEEDED</span>
+            <span class="placeholder__note">05_About_Us &mdash; 2012</span>
+          </div>
+          <div class="tl__text">
+            <h3 class="tl__title">MAYEIN is founded</h3>
+            <p>Started in Ibadan to support young people&rsquo;s development.</p>
+          </div>
+        </div>
+      </li>
+
+      <li class="tl__item" data-reveal>
+        <span class="tl__date">2021</span>
+        <div class="tl__card">
+          <div class="tl__img is-placeholder" role="img" aria-label="Photograph of the UN recognition to come">
+            <span class="placeholder__tag">IMAGE NEEDED</span>
+            <span class="placeholder__note">05_About_Us &mdash; 2021</span>
+          </div>
+          <div class="tl__text">
+            <h3 class="tl__title">Recognised by the United Nations</h3>
+            <p>MAYEIN receives special consultative status with ECOSOC.</p>
+          </div>
+        </div>
+      </li>
+
+      <li class="tl__item" data-reveal>
+        <span class="tl__date">2022</span>
+        <div class="tl__card">
+          <img class="tl__img" src="assets/asset_021.jpg"
+               alt="Guests gathered beneath the Sir Victor Thorpe Library Space sign at its unveiling" loading="lazy">
+          <div class="tl__text">
+            <h3 class="tl__title">Ten years, and a new library</h3>
+            <p>MAYEIN marks its 10th anniversary and unveils the Sir Victor Thorpe Library Space.</p>
+          </div>
+        </div>
+      </li>
+
+      <li class="tl__item" data-reveal>
+        <span class="tl__date is-pending" data-pending>Date to be confirmed</span>
+        <div class="tl__card">
+          <img class="tl__img" src="assets/asset_018.jpg"
+               alt="Young women in Oyo State School Girls General Assembly shirts under a balloon arch" loading="lazy">
+          <div class="tl__text">
+            <h3 class="tl__title">A partnership with Rockefeller Philanthropy</h3>
+            <p>Backing for work such as the Oyo State School Girls General Assembly.</p>
+          </div>
+        </div>
+      </li>
+
+      <li class="tl__item" data-reveal>
+        <span class="tl__date is-pending" data-pending>Date to be confirmed</span>
+        <div class="tl__card">
+          <img class="tl__img" src="assets/asset_006.jpeg"
+               alt="Community members at the SMART Library Project in Eleyele, Ibadan" loading="lazy">
+          <div class="tl__text">
+            <h3 class="tl__title">A SMART Library opens in Eleyele</h3>
+            <p>Skills programmes and AI tools for young people. <a class="textlink" href="smils.html">More on SMILS</a></p>
+          </div>
+        </div>
+      </li>
+
+      <li class="tl__item tl__item--now" data-reveal>
+        <span class="tl__date is-pending" data-pending>Date to be confirmed</span>
+        <div class="tl__card">
+          <img class="tl__img" src="assets/asset_010.jpg"
+               alt="Young people studying together in a SMART Library" loading="lazy">
+          <div class="tl__text">
+            <h3 class="tl__title">Over 23,000 young people reached</h3>
+            <p>And the work continues. <a class="textlink" href="projects.html">See our projects</a></p>
+          </div>
+        </div>
+      </li>
+
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== 4. MISSION, VISION, VALUES ===================== -->
+<!-- Mission and vision are MAYEIN's own wording, unchanged from the homepage.
+     The brief says the detail belongs here; the statements are as published,
+     so no further words are added to them. -->
+<section class="mv band band--white" id="mission">
+  <div class="container">
+    <div class="mv__grid">
+      <span class="mv__ring" aria-hidden="true"></span>
+
+      <div class="mv__col" data-reveal>
+        <h2 class="mv__heading">Our Mission</h2>
+        <p>To lead strategies that promote inclusive quality education and lifelong learning
+           for all, gender equity, and civic readiness for the attainment of positive youth
+           development.</p>
+      </div>
+
+      <div class="mv__col mv__col--vision" data-reveal data-reveal-delay="120">
+        <h2 class="mv__heading">Our Vision</h2>
+        <p>A country and continent where young people are thriving in communities, and
+           communities are thriving because of young people.</p>
+      </div>
+    </div>
+
+    <!-- TODO(copy): MAYEIN's values. The brief names the section but not the
+         values, so none are written here. -->
+    <div class="values" data-reveal data-reveal-delay="160">
+      <h2 class="mv__heading values__heading">Our Values</h2>
+      <ul class="focus focus--4">
+        <li class="focus__item is-pending" data-pending>Value &mdash; awaiting Comms</li>
+        <li class="focus__item is-pending" data-pending>Value &mdash; awaiting Comms</li>
+        <li class="focus__item is-pending" data-pending>Value &mdash; awaiting Comms</li>
+        <li class="focus__item is-pending" data-pending>Value &mdash; awaiting Comms</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 5. OUR APPROACH ===================== -->
+<!-- The four approaches are the brief's own list. A line under each is a
+     claim about how MAYEIN works, so it stays flagged. -->
+<section class="band band--light" id="approach">
+  <div class="container">
+    <div class="dsection__head" data-reveal>
+      <p class="eyebrow">Our approach</p>
+      <h2 class="section-title">How we work</h2>
+    </div>
+
+    <ul class="progs progs--2" data-reveal data-reveal-delay="80">
+      <li class="prog">
+        <h3 class="prog__title">Research and learning</h3>
+        <p class="is-pending" data-pending>One line &mdash; awaiting Programmes</p>
+      </li>
+      <li class="prog">
+        <h3 class="prog__title">Youth- and girl-centred toolkits</h3>
+        <p class="is-pending" data-pending>One line &mdash; awaiting Programmes</p>
+      </li>
+      <li class="prog">
+        <h3 class="prog__title">Flexible learning spaces</h3>
+        <p class="is-pending" data-pending>One line &mdash; awaiting Programmes</p>
+      </li>
+      <li class="prog">
+        <h3 class="prog__title">Community partnerships</h3>
+        <p class="is-pending" data-pending>One line &mdash; awaiting Programmes</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== 6. RECOGNITION & PARTNERS ===================== -->
+<!-- The registrations are real and already published in the footer.
+     Rockefeller is named as the brief names it; confirm the exact
+     legal name with Partnerships. No logos: written permission to
+     display each one is still open (§8 decision #5). -->
+<section class="band band--white" id="recognition">
+  <div class="container">
+    <div class="dsection__head" data-reveal>
+      <p class="eyebrow">Recognition &amp; partners</p>
+      <h2 class="section-title">Who stands behind the work</h2>
+    </div>
+
+    <ul class="trust" data-reveal data-reveal-delay="80">
+      <li class="trust__item">
+        <p class="trust__label">United Nations</p>
+        <p class="trust__value">Special Consultative Status with ECOSOC (2021)</p>
+      </li>
+      <li class="trust__item">
+        <p class="trust__label">Partner</p>
+        <p class="trust__value">Rockefeller Philanthropy</p>
+      </li>
+      <li class="trust__item">
+        <p class="trust__label">Registered in Nigeria</p>
+        <p class="trust__value">CAC/IT/NO 52811</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== 7. MEET THE TEAM TEASER ===================== -->
+<!-- Links to Our Team, which is the next page in the build order. -->
+<section class="band band--light" id="team-teaser">
+  <div class="container story">
+
+    <figure class="story__media" data-reveal>
+      <img src="assets/asset_003.jpg"
+           alt="MAYEIN staff and volunteers smiling and holding up leaflets" loading="lazy">
+    </figure>
+
+    <div class="story__text" data-reveal data-reveal-delay="140">
+      <p class="eyebrow">The people</p>
+      <h2 class="section-title">Meet the team</h2>
+      <p class="is-pending" data-pending>A line or two about the people behind MAYEIN &mdash; awaiting Comms</p>
+      <p class="ptext__more"><a class="textlink" href="team.html">Meet the team &rarr;</a></p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== 8. CALL TO ACTION (same block as the homepage §12) ===================== -->
+<section class="cta" id="cta">
+  <div class="container">
+    <h2 class="cta__title" data-reveal>Join our mission</h2>
+    <p class="cta__lead" data-reveal data-reveal-delay="80">
+      Give young people across Nigeria a fairer start &mdash; with your money or your time.
+    </p>
+    <div class="cta__actions" data-reveal data-reveal-delay="160">
+      <a class="btn btn--solid" href="donate.html">Donate</a>
+      <a class="btn btn--ghost" href="volunteer.html">Volunteer</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== GLOBAL FOOTER =====================
+     Keep this block identical on every page. Once there is more than
+     one page, move it to a shared include rather than copying it.
+     ========================================================== -->
+<footer class="site-footer" id="contact">
+
+  <!-- asset_011 / asset_11_...svg — navy curve carrying the CTA band
+       down into the footer -->
+  <div class="site-footer__wave" aria-hidden="true">
+    <svg width="100%" height="100" viewBox="0 0 1280 140" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <g fill="#000066"><path d="M320 28C160 28 80 49 0 70V0h1280v70c-80 21-160 42-320 42-320 0-320-84-640-84z"/></g>
+    </svg>
+  </div>
+
+  <!-- ---------- four columns ---------- -->
+  <div class="container footer__cols">
+
+    <!-- 1. brand -->
+    <div class="footer__col footer__col--brand" data-reveal>
+      <a class="footer__logo" href="index.html" aria-label="MAYEIN — back to homepage">
+        <img src="assets/asset_001.png" alt="MAYEIN — Mentors Assistance for Youth and Entrepreneurs Initiative">
+      </a>
+      <p class="footer__about">
+        A Nigerian nonprofit advancing positive youth development through education,
+        entrepreneurship, gender equity and civic engagement.<br>
+        Headquartered in Ibadan, reaching young people across 15 states.
+      </p>
+
+      <ul class="socials">
+        <li><a href="https://www.facebook.com/map2mayein" target="_blank" rel="noopener noreferrer" aria-label="MAYEIN on Facebook" class="social social--fb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9V7.5c0-.9.3-1.5 1.7-1.5H17V3.1A22 22 0 0 0 14.8 3C12.3 3 10.6 4.5 10.6 7.2V9H8v3.3h2.6V21H14v-8.7h2.6l.4-3.3z"/></svg></a></li>
+        <li><a href="https://x.com/mayeinorg" target="_blank" rel="noopener noreferrer" aria-label="MAYEIN on X" class="social social--x"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h4.2l4.6 6.2L17.2 3H21l-7.1 8 7.4 10h-4.2l-5-6.7L6.4 21H3l7.5-8.5z"/></svg></a></li>
+        <li><a href="https://www.instagram.com/mayeinorg" target="_blank" rel="noopener noreferrer" aria-label="MAYEIN on Instagram" class="social social--ig"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.8" y="3.8" width="16.4" height="16.4" rx="4.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.1" cy="6.9" r="1.2"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/mayein-organisation/" target="_blank" rel="noopener noreferrer" aria-label="MAYEIN on LinkedIn" class="social social--li"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.9 20H3.6V9.2h3.3zM5.2 7.7a1.9 1.9 0 1 1 0-3.8 1.9 1.9 0 0 1 0 3.8zM20.4 20h-3.3v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V20H10V9.2h3.1v1.5h.1a3.5 3.5 0 0 1 3.1-1.7c3.3 0 3.9 2.2 3.9 5z"/></svg></a></li>
+        <!-- YouTube icon intentionally omitted: MAYEIN has no channel yet.
+             Add it back here once a real URL exists. -->
+      </ul>
+    </div>
+
+    <!-- 2. quick links -->
+    <nav class="footer__col" aria-label="Quick links" data-reveal data-reveal-delay="80">
+      <h3 class="footer__heading">Quick Links</h3>
+      <ul class="footer__links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="smils.html">SMILS</a></li>
+        <li><a href="donate.html">Donate</a></li>
+      </ul>
+    </nav>
+
+    <!-- 3. more -->
+    <nav class="footer__col" aria-label="More" data-reveal data-reveal-delay="160">
+      <h3 class="footer__heading">More</h3>
+      <ul class="footer__links">
+        <li><a href="latest-content.html">Latest Content</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Volunteer</a></li>
+      </ul>
+    </nav>
+
+    <!-- 4. contact — all three locations -->
+    <div class="footer__col footer__col--contact" data-reveal data-reveal-delay="240">
+      <h3 class="footer__heading">Contact</h3>
+
+      <ul class="footer__contact">
+        <li>
+          <span class="footer__label">Headquarters</span>
+          <address>48, Adeyi Avenue, Old Bodija, Ibadan, Nigeria</address>
+        </li>
+        <li>
+          <span class="footer__label">MAYEIN Youth Centre</span>
+          <address>18, Zone 7, Alafia Estate, Alaka, Ojoo, Ibadan</address>
+        </li>
+        <li>
+          <span class="footer__label">MAYEIN H.E.E.D</span>
+          <address>SW9//844B Mko Abiola Way, Ring Road, Ibadan</address>
+        </li>
+      </ul>
+
+      <ul class="footer__contact footer__contact--direct">
+        <li><a href="tel:+2348110198698">+234 811 019 8698</a></li>
+        <li><a href="mailto:info@mayein.org">info@mayein.org</a></li>
+        <li><span class="footer__hours">Mon &ndash; Fri, 9AM &ndash; 5PM</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ---------- bottom bar ---------- -->
+  <div class="footer__bar">
+    <div class="container footer__bar-inner">
+      <p>&copy; <span id="year">2026</span> MAYEIN. All rights reserved.</p>
+      <p class="footer__legal">
+        Registered in Nigeria &middot; CAC/IT/NO 52811 &middot;
+        Special Consultative Status with the UN Economic and Social Council (2021)
+      </p>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
