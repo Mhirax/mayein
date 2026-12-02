@@ -1,7 +1,7 @@
 /* ============================================================
    MAYEIN — homepage
    Colour / radius / shadow / breakpoint tokens come from
-   mayein-...DESIGN.md. Type is matched to the screenshots
+   docs/DESIGN.md. Type is matched to the screenshots
    (the extracted Times New Roman scale was a bad capture).
    ============================================================ */
 
@@ -964,7 +964,7 @@ p:last-child { margin-bottom: 0; }
       rgba(14, 12, 25, .62) 0%,
       rgba(14, 12, 25, .74) 42%,
       rgba(14, 12, 25, .88) 100%),
-    url("assets/asset_015.jpg");
+    url("../images/photos/eleyele-smart-library-banner.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;

@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Our Team — MAYEIN</title>
 <meta name="description" content="The people behind MAYEIN: our founder, core team, board and advisors, interns and volunteers.">
-<link rel="icon" href="assets/asset_012.png" sizes="32x32">
-<link rel="apple-touch-icon" href="assets/asset_014.png">
+<link rel="icon" href="../../assets/images/brand/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/images/brand/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
 </head>
 <body class="page-team">
 
@@ -20,13 +20,13 @@
 <header class="site-header" id="siteHeader">
   <div class="header-inner">
 
-    <a class="logo" href="index.html" aria-label="MAYEIN — back to homepage">
-      <img src="assets/asset_001.png" alt="MAYEIN — Mentors Assistance for Youth and Entrepreneurs Initiative">
+    <a class="logo" href="../../index.html" aria-label="MAYEIN — back to homepage">
+      <img src="../../assets/images/brand/logo.png" alt="MAYEIN — Mentors Assistance for Youth and Entrepreneurs Initiative">
     </a>
 
     <nav class="nav" id="primaryNav" aria-label="Primary">
       <ul class="nav__list">
-        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li><a class="nav__link" href="../../index.html">Home</a></li>
 
         <li class="nav__item has-dropdown">
           <button class="nav__link nav__link--toggle" aria-expanded="false">
@@ -34,7 +34,7 @@
             <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
           </button>
           <ul class="dropdown">
-            <li><a href="about.html">Our Story</a></li>
+            <li><a href="../about/about.html">Our Story</a></li>
             <li><a href="team.html">Our Team</a></li>
             <li><a href="#">Volunteer</a></li>
           </ul>
@@ -46,7 +46,7 @@
             <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
           </button>
           <ul class="dropdown">
-            <li><a href="smils.html">SMILS</a></li>
+            <li><a href="../smils/smils.html">SMILS</a></li>
             <li><a href="#pillars">Education</a></li>
             <li><a href="#pillars">Entrepreneurship</a></li>
             <li><a href="#pillars">Gender Equity</a></li>
@@ -54,13 +54,13 @@
           </ul>
         </li>
 
-        <li><a class="nav__link" href="latest-content.html">Latest Content</a></li>
+        <li><a class="nav__link" href="../latest-content/latest-content.html">Latest Content</a></li>
         <li><a class="nav__link" href="#contact">Contact</a></li>
       </ul>
     </nav>
 
     <!-- stays outside .nav so it remains visible beside the burger on mobile -->
-    <a class="btn-donate" href="donate.html">Donate</a>
+    <a class="btn-donate" href="../donate/donate.html">Donate</a>
 
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
       <span></span><span></span><span></span>
@@ -85,7 +85,7 @@
      finished and only the data is missing.
 
      TO FILL IN (one <li class="person"> per person):
-       · drop the photo in assets/ as Firstname-Lastname.jpg, 800 x 1000
+       · drop the photo in pages/team/images/ as Firstname-Lastname.jpg, 800 x 1000
          portrait — every photo the same size and crop is what keeps the
          page from looking messy (§7.8)
        · replace the "Name" and "Role" placeholders; add the country in
@@ -101,7 +101,7 @@
 <!-- ===================== 1. PAGE TITLE BAND ===================== -->
 <section class="dhero dhero--band">
   <div class="dhero__media" aria-hidden="true">
-    <img src="assets/asset_017.jpg" alt="" width="1200" height="800" fetchpriority="high">
+    <img src="../../assets/images/photos/mentor-with-children.jpg" alt="" width="1200" height="800" fetchpriority="high">
   </div>
   <div class="container dhero__inner">
     <p class="eyebrow dhero__eyebrow">The people</p>
@@ -114,6 +114,7 @@
   <div class="container story">
 
     <figure class="story__media" data-reveal>
+      <!-- IMAGE SLOT team-01 : images/founder.jpg -->
       <div class="person__photo person__photo--feature is-placeholder" role="img" aria-label="Founder portrait to come">
         <span class="placeholder__tag">PHOTO NEEDED</span>
         <span class="placeholder__note">06_Our_Team &mdash; founder portrait</span>
@@ -140,6 +141,7 @@
     </div>
       <ul class="people">
         <li class="person" data-reveal>
+          <!-- IMAGE SLOT team-02 : images/core-1-Firstname-Lastname.jpg -->
           <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
             <span class="placeholder__tag">PHOTO NEEDED</span>
             <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
@@ -148,6 +150,7 @@
           <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
         </li>
         <li class="person" data-reveal data-reveal-delay="80">
+          <!-- IMAGE SLOT team-03 : images/core-2-Firstname-Lastname.jpg -->
           <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
             <span class="placeholder__tag">PHOTO NEEDED</span>
             <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
@@ -156,6 +159,7 @@
           <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
         </li>
         <li class="person" data-reveal data-reveal-delay="160">
+          <!-- IMAGE SLOT team-04 : images/core-3-Firstname-Lastname.jpg -->
           <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
             <span class="placeholder__tag">PHOTO NEEDED</span>
             <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
@@ -164,6 +168,7 @@
           <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
         </li>
         <li class="person" data-reveal data-reveal-delay="240">
+          <!-- IMAGE SLOT team-05 : images/core-4-Firstname-Lastname.jpg -->
           <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
             <span class="placeholder__tag">PHOTO NEEDED</span>
             <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
@@ -184,6 +189,7 @@
     </div>
       <ul class="people">
         <li class="person" data-reveal>
+          <!-- IMAGE SLOT team-06 : images/board-1-Firstname-Lastname.jpg -->
           <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
             <span class="placeholder__tag">PHOTO NEEDED</span>
             <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
@@ -192,6 +198,7 @@
           <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
         </li>
         <li class="person" data-reveal data-reveal-delay="80">
+          <!-- IMAGE SLOT team-07 : images/board-2-Firstname-Lastname.jpg -->
           <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
             <span class="placeholder__tag">PHOTO NEEDED</span>
             <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
@@ -200,6 +207,7 @@
           <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
         </li>
         <li class="person" data-reveal data-reveal-delay="160">
+          <!-- IMAGE SLOT team-08 : images/board-3-Firstname-Lastname.jpg -->
           <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
             <span class="placeholder__tag">PHOTO NEEDED</span>
             <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
@@ -208,6 +216,7 @@
           <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
         </li>
         <li class="person" data-reveal data-reveal-delay="240">
+          <!-- IMAGE SLOT team-09 : images/board-4-Firstname-Lastname.jpg -->
           <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
             <span class="placeholder__tag">PHOTO NEEDED</span>
             <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
@@ -231,6 +240,7 @@
     <h3 class="people__year" data-reveal><span class="is-pending" data-pending>Year &mdash; awaiting Comms</span></h3>
       <ul class="people">
         <li class="person" data-reveal>
+          <!-- IMAGE SLOT team-10 : images/intern-1-Firstname-Lastname.jpg -->
           <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
             <span class="placeholder__tag">PHOTO NEEDED</span>
             <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
@@ -239,6 +249,7 @@
           <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
         </li>
         <li class="person" data-reveal data-reveal-delay="80">
+          <!-- IMAGE SLOT team-11 : images/intern-2-Firstname-Lastname.jpg -->
           <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
             <span class="placeholder__tag">PHOTO NEEDED</span>
             <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
@@ -247,6 +258,7 @@
           <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
         </li>
         <li class="person" data-reveal data-reveal-delay="160">
+          <!-- IMAGE SLOT team-12 : images/intern-3-Firstname-Lastname.jpg -->
           <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
             <span class="placeholder__tag">PHOTO NEEDED</span>
             <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
@@ -255,6 +267,7 @@
           <p class="person__role"><span class="is-pending" data-pending>Role</span></p>
         </li>
         <li class="person" data-reveal data-reveal-delay="240">
+          <!-- IMAGE SLOT team-13 : images/intern-4-Firstname-Lastname.jpg -->
           <div class="person__photo is-placeholder" role="img" aria-label="Portrait to come">
             <span class="placeholder__tag">PHOTO NEEDED</span>
             <span class="placeholder__note">06_Our_Team &mdash; Firstname-Lastname.jpg</span>
@@ -277,7 +290,7 @@
       Mentor, tutor, read with children or help at an event &mdash; there&rsquo;s a place for your time.
     </p>
     <div class="cta__actions" data-reveal data-reveal-delay="160">
-      <a class="btn btn--solid" href="volunteer.html">Volunteer with us</a>
+      <a class="btn btn--solid" href="../volunteer/volunteer.html">Volunteer with us</a>
     </div>
   </div>
 </section>
@@ -290,7 +303,7 @@
      ========================================================== -->
 <footer class="site-footer" id="contact">
 
-  <!-- asset_011 / asset_11_...svg — navy curve carrying the CTA band
+  <!-- assets/images/unused/footer-wave.svg — navy curve carrying the CTA band
        down into the footer -->
   <div class="site-footer__wave" aria-hidden="true">
     <svg width="100%" height="100" viewBox="0 0 1280 140" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
@@ -303,8 +316,8 @@
 
     <!-- 1. brand -->
     <div class="footer__col footer__col--brand" data-reveal>
-      <a class="footer__logo" href="index.html" aria-label="MAYEIN — back to homepage">
-        <img src="assets/asset_001.png" alt="MAYEIN — Mentors Assistance for Youth and Entrepreneurs Initiative">
+      <a class="footer__logo" href="../../index.html" aria-label="MAYEIN — back to homepage">
+        <img src="../../assets/images/brand/logo.png" alt="MAYEIN — Mentors Assistance for Youth and Entrepreneurs Initiative">
       </a>
       <p class="footer__about">
         A Nigerian nonprofit advancing positive youth development through education,
@@ -326,10 +339,10 @@
     <nav class="footer__col" aria-label="Quick links" data-reveal data-reveal-delay="80">
       <h3 class="footer__heading">Quick Links</h3>
       <ul class="footer__links">
-        <li><a href="about.html">About Us</a></li>
+        <li><a href="../about/about.html">About Us</a></li>
         <li><a href="team.html">Our Team</a></li>
-        <li><a href="smils.html">SMILS</a></li>
-        <li><a href="donate.html">Donate</a></li>
+        <li><a href="../smils/smils.html">SMILS</a></li>
+        <li><a href="../donate/donate.html">Donate</a></li>
       </ul>
     </nav>
 
@@ -337,7 +350,7 @@
     <nav class="footer__col" aria-label="More" data-reveal data-reveal-delay="160">
       <h3 class="footer__heading">More</h3>
       <ul class="footer__links">
-        <li><a href="latest-content.html">Latest Content</a></li>
+        <li><a href="../latest-content/latest-content.html">Latest Content</a></li>
         <li><a href="#">Blog</a></li>
         <li><a href="#">Gallery</a></li>
         <li><a href="#">Volunteer</a></li>
@@ -387,6 +400,6 @@
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
 </button>
 
-<script src="script.js"></script>
+<script src="../../assets/js/script.js"></script>
 </body>
 </html>

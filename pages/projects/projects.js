@@ -30,12 +30,12 @@
       title: 'Oyo e-Literacy Project',
       /* printed on the laptop screens in the photograph */
       oneLiner: 'Basic computer skills for school children, for 21st-century preparedness.',
-      hero: 'assets/asset_016.jpg',
+      hero: '../../assets/images/photos/oyo-e-literacy-students.jpg',
       heroAlt: 'Secondary school students at their desks working on laptops branded for the MAYEIN Oyo e-Literacy Project',
       gallery: [
-        { src: 'assets/asset_008.jpg',  alt: 'A facilitator helping two students at their laptops during the project' },
-        { src: 'assets/asset_005.jpg',  alt: 'A MAYEIN facilitator guiding students through a digital literacy session' },
-        { src: 'assets/asset_020.jpg',  alt: 'Students raising their hands in a project classroom, smiling' }
+        { src: '../../assets/images/photos/e-literacy-facilitator.jpg',  alt: 'A facilitator helping two students at their laptops during the project' },
+        { src: '../../assets/images/photos/digital-literacy-session-wide.jpg',  alt: 'A MAYEIN facilitator guiding students through a digital literacy session' },
+        { src: '../../assets/images/photos/students-raising-hands.jpg',  alt: 'Students raising their hands in a project classroom, smiling' }
       ],
       challenge: null, did: null, impact: null
     },
@@ -44,10 +44,12 @@
       title: 'Oyo State School Girls General Assembly',
       /* the backdrop reads #GirlsinEducationDialogues #RighttoEducation #DefyGenderBias */
       oneLiner: 'Girls in Education Dialogues: school girls speaking up for the right to education.',
-      hero: 'assets/asset_018.jpg',
+      hero: '../../assets/images/photos/girls-assembly-six.jpg',
       heroAlt: 'Six young women in Oyo State School Girls General Assembly shirts standing together under a balloon arch',
       gallery: [
-        { src: 'assets/asset_007.jpg', alt: 'Three young women at the Oyo State School Girls General Assembly' }
+        { src: '../../assets/images/photos/girls-assembly-three.jpg', alt: 'Three young women at the Oyo State School Girls General Assembly' },
+        /* IMAGE SLOT projects-01 : images/school-girls-general-assembly-gallery-2.jpg */
+        /* IMAGE SLOT projects-02 : images/school-girls-general-assembly-gallery-3.jpg */
       ],
       challenge: null, did: null, impact: null
     },
@@ -56,35 +58,43 @@
       title: 'SMART Library Project',
       /* printed on the banner in the photograph */
       oneLiner: 'Skills programmes and AI tools for youth in Eleyele, Ibadan.',
-      hero: 'assets/asset_006.jpeg',
+      hero: '../../assets/images/photos/eleyele-smart-library-launch.jpeg',
       heroAlt: 'Community members gathered beneath the SMART Library Project banner in Eleyele, Ibadan',
       gallery: [
-        { src: 'assets/asset_010.jpg', alt: 'Students studying at tables in a SMART Library, beside full bookshelves' },
-        { src: 'assets/asset_021.jpg', alt: 'Guests beneath the Sir Victor Thorpe Library Space sign' }
+        { src: '../../assets/images/photos/smart-library-students.jpg', alt: 'Students studying at tables in a SMART Library, beside full bookshelves' },
+        { src: '../../assets/images/photos/sir-victor-thorpe-library.jpg', alt: 'Guests beneath the Sir Victor Thorpe Library Space sign' },
+        /* IMAGE SLOT projects-03 : images/smart-library-project-gallery-3.jpg */
       ],
-      more: { href: 'smils.html', label: 'See all SMILS libraries' },
+      more: { href: '../smils/smils.html', label: 'See all SMILS libraries' },
       challenge: null, did: null, impact: null
     },
     {
       slug: 'role-model-series',
       title: 'Role Model Series',
       oneLiner: null,
-      hero: 'assets/asset_009.jpeg',
+      hero: '../../assets/images/photos/role-model-series-launch.jpeg',
       heroAlt: 'Guests holding copies of the MAYEIN Role Model Series at its launch',
-      gallery: [],
+      gallery: [
+        /* IMAGE SLOT projects-04 : images/role-model-series-gallery-1.jpg */
+        /* IMAGE SLOT projects-05 : images/role-model-series-gallery-2.jpg */
+        /* IMAGE SLOT projects-06 : images/role-model-series-gallery-3.jpg */
+      ],
       challenge: null, did: null, impact: null
     },
     {
       slug: 'nationwide-reading-campaign',
       title: 'Nationwide Reading Campaign',
       oneLiner: null,
-      hero: 'assets/asset_017.jpg',
+      hero: '../../assets/images/photos/mentor-with-children.jpg',
       heroAlt: 'A MAYEIN mentor in a Nationwide Reading Campaign shirt talking with children around a laptop',
       gallery: [
-        { src: 'assets/asset_003.jpg', alt: 'MAYEIN volunteers and staff smiling and holding up leaflets' }
+        { src: '../../assets/images/photos/volunteers-with-leaflets.jpg', alt: 'MAYEIN volunteers and staff smiling and holding up leaflets' },
+        /* IMAGE SLOT projects-07 : images/nationwide-reading-campaign-gallery-2.jpg */
+        /* IMAGE SLOT projects-08 : images/nationwide-reading-campaign-gallery-3.jpg */
       ],
       challenge: null, did: null, impact: null
     }
+    /* IMAGE SLOT projects-09 : a sixth project - copy a whole { ... } block above. See IMAGES.md */
   ];
 
   var PENDING_LINE = 'One-line description — awaiting Programmes';
